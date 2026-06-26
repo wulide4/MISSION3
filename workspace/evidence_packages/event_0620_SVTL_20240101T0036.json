@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "package_type": "event",
+  "task": {
+    "task_name": "0620 · 标准扰动分析",
+    "analysis_status": "已完成",
+    "station_count": 8,
+    "obs_file_count": 24,
+    "result_count": 31,
+    "time_range": "2024-01-01"
+  },
+  "event": {
+    "event_type": "station_event",
+    "risk_level": "中风险",
+    "confidence": 0.7,
+    "start_time": "00:36",
+    "end_time": "00:43",
+    "stations": [
+      "SVTL"
+    ],
+    "trigger_metrics": [
+      "S4C",
+      "ROTI"
+    ]
+  },
+  "deterministic_conclusion": {
+    "summary": "SVTL 在 00:36—00:43 检出中风险电离层扰动关注事件。",
+    "regional_support": "该站点事件尚未形成多站一致的区域扰动。",
+    "decision_source": "确定性规则与证据链"
+  },
+  "evidence": [
+    {
+      "evidence_id": "EV-001",
+      "metric": "S4C",
+      "metric_label": "S4C（SNR 波动代理）",
+      "station": "SVTL",
+      "peak": 1.0,
+      "threshold": 0.25,
+      "exceedance_ratio": 4.0,
+      "weight": 0.3,
+      "source": "risk_evidence",
+      "s4c_proxy": true
+    },
+    {
+      "evidence_id": "EV-002",
+      "metric": "ROTI",
+      "metric_label": "ROTI",
+      "station": "SVTL",
+      "peak": 2.5388,
+      "threshold": 0.5,
+      "exceedance_ratio": 5.0775,
+      "weight": 0.2,
+      "source": "risk_evidence",
+      "s4c_proxy": false
+    }
+  ],
+  "metric_series_summary": [
+    {
+      "metric": "S4C",
+      "metric_label": "S4C（SNR 波动代理）",
+      "station": "SVTL",
+      "window": "event",
+      "p95": 0.8923,
+      "max": 0.9882,
+      "mean": 0.1419,
+      "result_missing_ratio": 0.705,
+      "valid_samples": 95,
+      "effective_metric_satellites": 6.79,
+      "threshold": 0.25,
+      "exceedance_ratio": 3.9528
+    },
+    {
+      "metric": "ROTI",
+      "metric_label": "ROTI",
+      "station": "SVTL",
+      "window": "event",
+      "p95": 1.9677,
+      "max": 2.5388,
+      "mean": 0.5507,
+      "result_missing_ratio": 0.8012,
+      "valid_samples": 64,
+      "effective_metric_satellites": 4.57,
+      "threshold": 0.5,
+      "exceedance_ratio": 5.0776
+    }
+  ],
+  "observation_impact": {
+    "scope": "指标结果层面",
+    "result_missing_ratio": "75%",
+    "valid_samples": 159,
+    "effective_metric_satellites": 5.68,
+    "trigger_strength": "ROTI 超阈 5.0775 倍，S4C（SNR 波动代理） 超阈 4.0 倍",
+    "statement": "该结果反映指标结果层面的观测支持与扰动风险，不等同于定位误差。建议对该时段内的高精度 GNSS 作业数据进行质量复核。"
+  },
+  "spatial_context": {
+    "available_layers": [
+      "测站分布",
+      "站点事件风险",
+      "ROTI 测站统计",
+      "观测支持度"
+    ],
+    "selected_layer_notes": [],
+    "regional_support_area": "站点事件为单站结果层面的关注事件，未形成独立区域范围。"
+  },
+  "limitations": [
+    "结果缺失率基于指标结果序列统计，不等同于原始观测缺失率。",
+    "当前版本未接入定位解算结果，暂不量化定位误差。",
+    "S4C 为 SNR 波动代理指标，不等同于专业闪烁接收机输出的标准 S4。"
+  ],
+  "provenance": {
+    "generated_at": "2026-06-21T12:45:20.722228Z",
+    "rule_version": "rules-v1",
+    "source": "ISD deterministic analysis"
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "schema_version": "1.0",
+  "package_type": "task",
+  "task": {
+    "task_name": "0621 · 标准扰动分析",
+    "analysis_status": "已完成",
+    "station_count": 9,
+    "data_file_count": 34,
+    "obs_file_count": 27,
+    "result_count": 44,
+    "time_range": "2025-01-01"
+  },
+  "data_overview": {
+    "stations": 9,
+    "obs_files": 27,
+    "systems": [
+      "GPS"
+    ],
+    "available_metrics": [
+      "ROTI",
+      "AATR",
+      "IAATR",
+      "S4C",
+      "DIXSG"
+    ],
+    "data_limitations": [
+      "结果缺失率基于指标结果序列统计，不等同于原始观测缺失率。",
+      "当前版本未接入定位解算结果，暂不量化定位误差。",
+      "S4C 为 SNR 波动代理指标，不等同于专业闪烁接收机输出的标准 S4。"
+    ]
+  },
+  "result_overview": {
+    "station_event_count": 233,
+    "regional_event_count": 3,
+    "highest_risk": "中风险",
+    "average_confidence": 0.758,
+    "conclusion": "发现 3 个区域级扰动事件，建议结合证据链与空间图层复核。"
+  },
+  "station_event_summary": [
+    {
+      "event_type": "station_event",
+      "risk_level": "低风险",
+      "confidence": 0.75,
+      "start_time": "00:00",
+      "end_time": "00:08",
+      "stations": [
+        "SHAO"
+      ],
+      "trigger_metrics": [
+        "S4C",
+        "IAATR"
+      ]
+    },
+    {
+      "event_type": "station_event",
+      "risk_level": "中风险",
+      "confidence": 0.85,
+      "start_time": "00:25",
+      "end_time": "00:51",
+      "stations": [
+        "BJFS"
+      ],
+      "trigger_metrics": [
+        "S4C",
+        "ROTI",
+        "IAATR"
+      ]
+    },
+    {
+      "event_type": "station_event",
+      "risk_level": "低风险",
+      "confidence": 0.75,
+      "start_time": "00:44",
+      "end_time": "00:55",
+      "stations": [
+        "SHAO"
+      ],
+      "trigger_metrics": [
+        "S4C",
+        "IAATR"
+      ]
+    },
+    {
+      "event_type": "station_event",
+      "risk_level": "低风险",
+      "confidence": 0.75,
+      "start_time": "00:56",
+      "end_time": "01:07",
+      "stations": [
+        "SHAO"
+      ],
+      "trigger_metrics": [
+        "S4C",
+        "IAATR"
+      ]
+    },
+    {
+      "event_type": "station_event",
+      "risk_level": "低风险",
+      "confidence": 0.75,
+      "start_time": "00:58",
+      "end_time": "01:10",
+      "stations": [
+        "BJFS"
+      ],
+      "trigger_metrics": [
+        "ROTI",
+        "IAATR"
+      ]
+    },
+    {
+      "event_type": "station_event",
+      "risk_level": "低风险",
+      "confidence": 0.75,
+      "start_time": "01:10",
+      "end_time": "01:34",
+      "stations": [
+        "CHAN"
+      ],
+      "trigger_metrics": [
+        "ROTI",
+        "IAATR"
+      ]
+    },
+    {
+      "event_type": "station_event",
+      "risk_level": "低风险",
+      "confidence": 0.75,
+      "start_time": "01:11",
+      "end_time": "01:23",
+      "stations": [
+        "BJFS"
+      ],
+      "trigger_metrics": [
+        "ROTI",
+        "IAATR"
+      ]
+    },
+    {
+      "event_type": "station_event",
+      "risk_level": "中风险",
+      "confidence": 0.85,
+      "start_time": "01:28",
+      "end_time": "01:54",
+      "stations": [
+        "URUM"
+      ],
+      "trigger_metrics": [
+        "S4C",
+        "ROTI",
+        "IAATR"
+      ]
+    },
+    {
+      "event_type": "station_event",
+      "risk_level": "低风险",
+      "confidence": 0.75,
+      "start_time": "01:36",
+      "end_time": "01:57",
+      "stations": [
+        "HKSL"
+      ],
+      "trigger_metrics": [
+        "ROTI",
+        "IAATR"
+      ]
+    },
+    {
+      "event_type": "station_event",
+      "risk_level": "低风险",
+      "confidence": 0.75,
+      "start_time": "01:36",
+      "end_time": "01:48",
+      "stations": [
+        "HKWS"
+      ],
+      "trigger_metrics": [
+        "ROTI",
+        "IAATR"
+      ]
+    }
+  ],
+  "regional_event_summary": [
+    {
+      "event_type": "regional_event",
+      "risk_level": "中风险",
+      "confidence": 0.85,
+      "start_time": "09:46",
+      "end_time": "10:41",
+      "stations": [
+        "SHAO",
+        "WUHN"
+      ],
+      "trigger_metrics": []
+    },
+    {
+      "event_type": "regional_event",
+      "risk_level": "中风险",
+      "confidence": 0.85,
+      "start_time": "15:03",
+      "end_time": "16:03",
+      "stations": [
+        "HKSL",
+        "HKWS"
+      ],
+      "trigger_metrics": []
+    },
+    {
+      "event_type": "regional_event",
+      "risk_level": "中风险",
+      "confidence": 0.85,
+      "start_time": "20:18",
+      "end_time": "21:18",
+      "stations": [
+        "HKSL",
+        "HKWS"
+      ],
+      "trigger_metrics": []
+    }
+  ],
+  "spatial_layer_availability": [
+    {
+      "layer_id": "station_distribution",
+      "name": "测站分布",
+      "available": true,
+      "reason": null
+    },
+    {
+      "layer_id": "station_event_risk",
+      "name": "站点事件风险",
+      "available": true,
+      "reason": null
+    },
+    {
+      "layer_id": "roti_station_stat",
+      "name": "ROTI 测站统计",
+      "available": true,
+      "reason": null
+    },
+    {
+      "layer_id": "dixsg_grid",
+      "name": "DIXSG 网格",
+      "available": true,
+      "reason": null
+    },
+    {
+      "layer_id": "ipp_points",
+      "name": "IPP 覆盖点",
+      "available": true,
+      "reason": null
+    },
+    {
+      "layer_id": "observation_support",
+      "name": "观测支持度",
+      "available": true,
+      "reason": null
+    }
+  ],
+  "report_suggestions": [
+    "报告应包含分析概况、数据质量摘要、风险事件摘要和关键证据摘要。",
+    "站点级关注事件可用于展示事件详情、证据表、指标曲线与观测影响摘要。",
+    "区域事件建议补充成员站点证据、空间图层说明和区域 CORS 站网复核建议。",
+    "报告中需明确 S4C 为 SNR 波动代理指标。"
+  ],
+  "limitations": [
+    "结果缺失率基于指标结果序列统计，不等同于原始观测缺失率。",
+    "当前版本未接入定位解算结果，暂不量化定位误差。",
+    "S4C 为 SNR 波动代理指标，不等同于专业闪烁接收机输出的标准 S4。",
+    "区域事件范围为多站支持范围，不代表精确扰动边界。"
+  ],
+  "provenance": {
+    "generated_at": "2026-06-21T12:45:21.056890Z",
+    "rule_version": "rules-v1",
+    "source": "ISD deterministic analysis"
+  }
+}

@@ -1,0 +1,1 @@
+﻿"""Ionospheric Scintillation Detection package."""

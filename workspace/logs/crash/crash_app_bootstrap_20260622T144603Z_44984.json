@@ -1,0 +1,11 @@
+{
+  "timestampUtc": "2026-06-22T14:46:03.454238+00:00",
+  "source": "app_bootstrap",
+  "pythonVersion": "3.11.15 | packaged by conda-forge | (main, Mar  5 2026, 16:36:00) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.22631-SP0",
+  "pid": 44984,
+  "exceptionType": "NameError",
+  "message": "name 'border' is not defined",
+  "traceback": "Traceback (most recent call last):\n  File \"E:\\2026_mapping_competition\\备份0622\\ISD\\src\\isd\\__main__.py\", line 31, in main\n    exit_code = run(context)\n                ^^^^^^^^^^^^\n  File \"E:\\2026_mapping_competition\\备份0622\\ISD\\src\\isd\\ui\\main_window.py\", line 217, in run\n    win = MainWindow(context)\n          ^^^^^^^^^^^^^^^^^^^\n  File \"E:\\2026_mapping_competition\\备份0622\\ISD\\src\\isd\\ui\\main_window.py\", line 54, in __init__\n    self.project_workspace_page = ProjectWorkspacePage(context.command_bus, self.workspace_context)\n                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\2026_mapping_competition\\备份0622\\ISD\\src\\isd\\ui\\project_shell\\project_workspace_page.py\", line 126, in __init__\n    self._build_ui()\n  File \"E:\\2026_mapping_competition\\备份0622\\ISD\\src\\isd\\ui\\project_shell\\project_workspace_page.py\", line 139, in _build_ui\n    self.main_splitter.addWidget(self._build_left_panel())\n                                 ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\2026_mapping_competition\\备份0622\\ISD\\src\\isd\\ui\\project_shell\\project_workspace_page.py\", line 223, in _build_left_panel\n    border: none;\n    ^^^^^^\nNameError: name 'border' is not defined\n",
+  "context": {}
+}

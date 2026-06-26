@@ -1,0 +1,1 @@
+{"source": "regional_roti_ipp_grid_binning", "station": "SHAO", "date": "2025-01-01", "system": "GPS", "metric": "REGIONAL_ROTI", "stationCount": 9, "seriesShape": [24], "gridShape": [43, 80], "latRange": [11.654032298282354, 54.52592235988452], "lonRange": [67.71376430348809, 147.26139112734154], "resolution": [1.0, 1.0]}

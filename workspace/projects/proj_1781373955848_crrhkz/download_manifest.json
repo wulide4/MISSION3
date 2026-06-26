@@ -1,0 +1,225 @@
+{
+  "updatedAt": "2026-06-13T18:08:25Z",
+  "results": [
+    {
+      "success": true,
+      "canonical_key": "CLK:2024-01-01",
+      "kind": "CLK",
+      "file_path": "workspace\\projects\\proj_1781373955848_crrhkz\\raw\\clk\\IGS0OPSFIN_20240010000_01D_05M_CLK.CLK",
+      "raw_path": "workspace\\projects\\proj_1781373955848_crrhkz\\raw\\clk\\IGS0OPSFIN_20240010000_01D_05M_CLK.CLK.gz",
+      "url": "https://cddis.nasa.gov/archive/gnss/products/2295/IGS0OPSFIN_20240010000_01D_05M_CLK.CLK.gz",
+      "source_used": "CDDIS_IGS_clk",
+      "size": 5031416,
+      "elapsed_sec": 9.295760099999995,
+      "skipped": false,
+      "imported": true,
+      "error": "",
+      "attempts": [
+        {
+          "url": "https://cddis.nasa.gov/archive/gnss/products/2295/IGS0OPSFIN_20240010000_01D_05M_CLK.CLK.gz",
+          "source": "CDDIS_IGS_clk",
+          "success": true,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "success": true,
+      "canonical_key": "OBS:BADG:2024-01-01",
+      "kind": "OBS",
+      "file_path": "workspace\\projects\\proj_1781373955848_crrhkz\\raw\\obs\\badg0010.24o",
+      "raw_path": "workspace\\projects\\proj_1781373955848_crrhkz\\raw\\obs\\badg0010.24d.gz",
+      "url": "https://cddis.nasa.gov/archive/gnss/data/daily/2024/001/24d/badg0010.24d.gz",
+      "source_used": "CDDIS_obs_d",
+      "size": 15621715,
+      "elapsed_sec": 9.65660539999999,
+      "skipped": false,
+      "imported": true,
+      "error": "",
+      "attempts": [
+        {
+          "url": "https://cddis.nasa.gov/archive/gnss/data/daily/2024/001/24d/badg0010.24d.gz",
+          "source": "CDDIS_obs_d",
+          "success": true,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "success": true,
+      "canonical_key": "OBS:IRKJ:2024-01-01",
+      "kind": "OBS",
+      "file_path": "workspace\\projects\\proj_1781373955848_crrhkz\\raw\\obs\\irkj0010.24o",
+      "raw_path": "workspace\\projects\\proj_1781373955848_crrhkz\\raw\\obs\\irkj0010.24d.gz",
+      "url": "https://cddis.nasa.gov/archive/gnss/data/daily/2024/001/24d/irkj0010.24d.gz",
+      "source_used": "CDDIS_obs_d",
+      "size": 7760410,
+      "elapsed_sec": 12.462953699999986,
+      "skipped": false,
+      "imported": true,
+      "error": "",
+      "attempts": [
+        {
+          "url": "https://cddis.nasa.gov/archive/gnss/data/daily/2024/001/24d/irkj0010.24d.gz",
+          "source": "CDDIS_obs_d",
+          "success": true,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "success": true,
+      "canonical_key": "OBS:MDVJ:2024-01-01",
+      "kind": "OBS",
+      "file_path": "workspace\\projects\\proj_1781373955848_crrhkz\\raw\\obs\\mdvj0010.24o",
+      "raw_path": "workspace\\projects\\proj_1781373955848_crrhkz\\raw\\obs\\mdvj0010.24d.gz",
+      "url": "https://cddis.nasa.gov/archive/gnss/data/daily/2024/001/24d/mdvj0010.24d.gz",
+      "source_used": "CDDIS_obs_d",
+      "size": 5628182,
+      "elapsed_sec": 12.425876899999992,
+      "skipped": false,
+      "imported": true,
+      "error": "",
+      "attempts": [
+        {
+          "url": "https://cddis.nasa.gov/archive/gnss/data/daily/2024/001/24d/mdvj0010.24d.gz",
+          "source": "CDDIS_obs_d",
+          "success": true,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "success": true,
+      "canonical_key": "OBS:NOVM:2024-01-01",
+      "kind": "OBS",
+      "file_path": "workspace\\projects\\proj_1781373955848_crrhkz\\raw\\obs\\novm0010.24o",
+      "raw_path": "workspace\\projects\\proj_1781373955848_crrhkz\\raw\\obs\\novm0010.24d.gz",
+      "url": "https://cddis.nasa.gov/archive/gnss/data/daily/2024/001/24d/novm0010.24d.gz",
+      "source_used": "CDDIS_obs_d",
+      "size": 6449975,
+      "elapsed_sec": 6.178015999999985,
+      "skipped": false,
+      "imported": true,
+      "error": "",
+      "attempts": [
+        {
+          "url": "https://cddis.nasa.gov/archive/gnss/data/daily/2024/001/24d/novm0010.24d.gz",
+          "source": "CDDIS_obs_d",
+          "success": true,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "success": true,
+      "canonical_key": "OBS:NVSK:2024-01-01",
+      "kind": "OBS",
+      "file_path": "workspace\\projects\\proj_1781373955848_crrhkz\\raw\\obs\\nvsk0010.24o",
+      "raw_path": "workspace\\projects\\proj_1781373955848_crrhkz\\raw\\obs\\nvsk0010.24d.gz",
+      "url": "https://cddis.nasa.gov/archive/gnss/data/daily/2024/001/24d/nvsk0010.24d.gz",
+      "source_used": "CDDIS_obs_d",
+      "size": 3984786,
+      "elapsed_sec": 5.27945840000001,
+      "skipped": false,
+      "imported": true,
+      "error": "",
+      "attempts": [
+        {
+          "url": "https://cddis.nasa.gov/archive/gnss/data/daily/2024/001/24d/nvsk0010.24d.gz",
+          "source": "CDDIS_obs_d",
+          "success": true,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "success": true,
+      "canonical_key": "OBS:POL2:2024-01-01",
+      "kind": "OBS",
+      "file_path": "workspace\\projects\\proj_1781373955848_crrhkz\\raw\\obs\\pol20010.24o",
+      "raw_path": "workspace\\projects\\proj_1781373955848_crrhkz\\raw\\obs\\pol20010.24d.gz",
+      "url": "https://cddis.nasa.gov/archive/gnss/data/daily/2024/001/24d/pol20010.24d.gz",
+      "source_used": "CDDIS_obs_d",
+      "size": 9661292,
+      "elapsed_sec": 5.593370399999998,
+      "skipped": false,
+      "imported": true,
+      "error": "",
+      "attempts": [
+        {
+          "url": "https://cddis.nasa.gov/archive/gnss/data/daily/2024/001/24d/pol20010.24d.gz",
+          "source": "CDDIS_obs_d",
+          "success": true,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "success": true,
+      "canonical_key": "OBS:SVTL:2024-01-01",
+      "kind": "OBS",
+      "file_path": "workspace\\projects\\proj_1781373955848_crrhkz\\raw\\obs\\svtl0010.24o",
+      "raw_path": "workspace\\projects\\proj_1781373955848_crrhkz\\raw\\obs\\svtl0010.24d.gz",
+      "url": "https://cddis.nasa.gov/archive/gnss/data/daily/2024/001/24d/svtl0010.24d.gz",
+      "source_used": "CDDIS_obs_d",
+      "size": 15404567,
+      "elapsed_sec": 6.6915691000000095,
+      "skipped": false,
+      "imported": true,
+      "error": "",
+      "attempts": [
+        {
+          "url": "https://cddis.nasa.gov/archive/gnss/data/daily/2024/001/24d/svtl0010.24d.gz",
+          "source": "CDDIS_obs_d",
+          "success": true,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "success": true,
+      "canonical_key": "OBS:ZECK:2024-01-01",
+      "kind": "OBS",
+      "file_path": "workspace\\projects\\proj_1781373955848_crrhkz\\raw\\obs\\zeck0010.24o",
+      "raw_path": "workspace\\projects\\proj_1781373955848_crrhkz\\raw\\obs\\zeck0010.24d.gz",
+      "url": "https://cddis.nasa.gov/archive/gnss/data/daily/2024/001/24d/zeck0010.24d.gz",
+      "source_used": "CDDIS_obs_d",
+      "size": 16318840,
+      "elapsed_sec": 6.94207080000001,
+      "skipped": false,
+      "imported": true,
+      "error": "",
+      "attempts": [
+        {
+          "url": "https://cddis.nasa.gov/archive/gnss/data/daily/2024/001/24d/zeck0010.24d.gz",
+          "source": "CDDIS_obs_d",
+          "success": true,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "success": true,
+      "canonical_key": "SP3:2024-01-01",
+      "kind": "SP3",
+      "file_path": "workspace\\projects\\proj_1781373955848_crrhkz\\raw\\sp3\\IGS0OPSFIN_20240010000_01D_15M_ORB.SP3",
+      "raw_path": "workspace\\projects\\proj_1781373955848_crrhkz\\raw\\sp3\\IGS0OPSFIN_20240010000_01D_15M_ORB.SP3.gz",
+      "url": "https://cddis.nasa.gov/archive/gnss/products/2295/IGS0OPSFIN_20240010000_01D_15M_ORB.SP3.gz",
+      "source_used": "CDDIS_IGS_sp3",
+      "size": 253250,
+      "elapsed_sec": 5.408107999999999,
+      "skipped": false,
+      "imported": true,
+      "error": "",
+      "attempts": [
+        {
+          "url": "https://cddis.nasa.gov/archive/gnss/products/2295/IGS0OPSFIN_20240010000_01D_15M_ORB.SP3.gz",
+          "source": "CDDIS_IGS_sp3",
+          "success": true,
+          "error": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "knowledge_base_version": "1.0.0",
+  "updated_at": "2026-06-22",
+  "entry_files": [
+    "metrics.json",
+    "layers.json",
+    "data_requirements.json",
+    "analysis_terms.json",
+    "help_tasks.json",
+    "safety_rules.json"
+  ]
+}

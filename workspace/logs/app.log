@@ -1,0 +1,904 @@
+Found gLAB at alternative location: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe
+Running gLAB: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\albh0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240830000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\ISD\workspace\shared\atx\igs20.atx -pre:dec 300 -pre:elevation 30 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB produced no valid output, falling back to approx_xyz
+Using PPP receiver XYZ: -2341332.8800 -3539049.5100 4745791.3600
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 25 sats, median L1 corr = 30057573.1 m
+SIGMA_PHI_F: Applied PPP correction, shape: (2880, 25)
+SIGMA_PHI_F: Using Butterworth filter with 3rd-order polynomial detrend
+Found gLAB at alternative location: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe
+Running gLAB: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\albh0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240830000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\ISD\workspace\shared\atx\igs20.atx -pre:dec 300 -pre:elevation 30 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB produced no valid output, falling back to approx_xyz
+Using PPP receiver XYZ: -2341332.8800 -3539049.5100 4745791.3600
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 24 sats, median L1 corr = 26321019.9 m
+SIGMA_PHI_F: Applied PPP correction, shape: (2880, 24)
+SIGMA_PHI_F: Using Butterworth filter with 3rd-order polynomial detrend
+Found gLAB at alternative location: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe
+Running gLAB: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\albh0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240830000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\ISD\workspace\shared\atx\igs20.atx -pre:dec 300 -pre:elevation 30 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB produced no valid output, falling back to approx_xyz
+Using PPP receiver XYZ: -2341332.8800 -3539049.5100 4745791.3600
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 25 sats, median L1 corr = 30057573.1 m
+SIGMA_PHI_F: Applied PPP correction, shape: (2880, 25)
+SIGMA_PHI_F: Using Butterworth filter with 3rd-order polynomial detrend
+Found gLAB at alternative location: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe
+Running gLAB: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\albh0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240830000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\ISD\workspace\shared\atx\igs20.atx -pre:dec 300 -pre:elevation 30 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB produced no valid output, falling back to approx_xyz
+Using PPP receiver XYZ: -2341332.8800 -3539049.5100 4745791.3600
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 24 sats, median L1 corr = 26321019.9 m
+SIGMA_PHI_F: Applied PPP correction, shape: (2880, 24)
+SIGMA_PHI_F: Using Butterworth filter with 3rd-order polynomial detrend
+Found gLAB at alternative location: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe
+Running gLAB: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\albh0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240830000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\ISD\workspace\shared\atx\igs20.atx -pre:dec 300 -pre:elevation 30 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB produced no valid output, falling back to approx_xyz
+Using PPP receiver XYZ: -2341332.8800 -3539049.5100 4745791.3600
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 32 sats, median L1 corr = 27294451.0 m
+SIGMA_PHI_F: Applied PPP correction, shape: (2880, 32)
+SIGMA_PHI_F: Using Butterworth filter with 3rd-order polynomial detrend
+Found gLAB at alternative location: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe
+Running gLAB: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\bamf0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240830000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\ISD\workspace\shared\atx\igs20.atx -pre:dec 300 -pre:elevation 30 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB produced no valid output, falling back to approx_xyz
+Using PPP receiver XYZ: -2420721.2000 -3439856.0610 4778532.6750
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 27 sats, median L1 corr = 30191812.9 m
+SIGMA_PHI_F: Applied PPP correction, shape: (2880, 27)
+SIGMA_PHI_F: Using Butterworth filter with 3rd-order polynomial detrend
+Found gLAB at alternative location: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe
+Running gLAB: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\bamf0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240830000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\ISD\workspace\shared\atx\igs20.atx -pre:dec 300 -pre:elevation 30 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB produced no valid output, falling back to approx_xyz
+Using PPP receiver XYZ: -2420721.2000 -3439856.0610 4778532.6750
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 25 sats, median L1 corr = 30057152.0 m
+SIGMA_PHI_F: Applied PPP correction, shape: (2880, 25)
+SIGMA_PHI_F: Using Butterworth filter with 3rd-order polynomial detrend
+Found gLAB at alternative location: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe
+Running gLAB: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\bamf0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240830000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\ISD\workspace\shared\atx\igs20.atx -pre:dec 300 -pre:elevation 30 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB produced no valid output, falling back to approx_xyz
+Using PPP receiver XYZ: -2420721.2000 -3439856.0610 4778532.6750
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 26 sats, median L1 corr = 26304645.6 m
+SIGMA_PHI_F: Applied PPP correction, shape: (2880, 26)
+SIGMA_PHI_F: Using Butterworth filter with 3rd-order polynomial detrend
+Found gLAB at alternative location: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe
+Running gLAB: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\bamf0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240830000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\ISD\workspace\shared\atx\igs20.atx -pre:dec 300 -pre:elevation 30 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB produced no valid output, falling back to approx_xyz
+Using PPP receiver XYZ: -2420721.2000 -3439856.0610 4778532.6750
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 32 sats, median L1 corr = 27293873.6 m
+SIGMA_PHI_F: Applied PPP correction, shape: (2880, 32)
+SIGMA_PHI_F: Using Butterworth filter with 3rd-order polynomial detrend
+Found gLAB at alternative location: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe
+Running gLAB: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\chwk0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240830000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\ISD\workspace\shared\atx\igs20.atx -pre:dec 300 -pre:elevation 30 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB produced no valid output, falling back to approx_xyz
+Using PPP receiver XYZ: -2215259.7300 -3543996.8300 4802098.7700
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 24 sats, median L1 corr = 29483200.9 m
+SIGMA_PHI_F: Applied PPP correction, shape: (2880, 24)
+SIGMA_PHI_F: Using Butterworth filter with 3rd-order polynomial detrend
+Found gLAB at alternative location: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe
+Running gLAB: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\chwk0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240830000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\ISD\workspace\shared\atx\igs20.atx -pre:dec 300 -pre:elevation 30 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB produced no valid output, falling back to approx_xyz
+Using PPP receiver XYZ: -2215259.7300 -3543996.8300 4802098.7700
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 25 sats, median L1 corr = 30056649.5 m
+SIGMA_PHI_F: Applied PPP correction, shape: (2880, 25)
+SIGMA_PHI_F: Using Butterworth filter with 3rd-order polynomial detrend
+Found gLAB at alternative location: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe
+Running gLAB: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\chwk0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240830000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\ISD\workspace\shared\atx\igs20.atx -pre:dec 300 -pre:elevation 30 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB produced no valid output, falling back to approx_xyz
+Using PPP receiver XYZ: -2215259.7300 -3543996.8300 4802098.7700
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 26 sats, median L1 corr = 26301262.7 m
+SIGMA_PHI_F: Applied PPP correction, shape: (2880, 26)
+SIGMA_PHI_F: Using Butterworth filter with 3rd-order polynomial detrend
+Found gLAB at alternative location: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe
+Running gLAB: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\chwk0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240830000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\ISD\workspace\shared\atx\igs20.atx -pre:dec 300 -pre:elevation 30 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB produced no valid output, falling back to approx_xyz
+Using PPP receiver XYZ: -2215259.7300 -3543996.8300 4802098.7700
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 32 sats, median L1 corr = 27296681.6 m
+SIGMA_PHI_F: Applied PPP correction, shape: (2880, 32)
+SIGMA_PHI_F: Using Butterworth filter with 3rd-order polynomial detrend
+Found gLAB at alternative location: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe
+Running gLAB: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\holb0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240830000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\ISD\workspace\shared\atx\igs20.atx -pre:dec 300 -pre:elevation 30 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB produced no valid output, falling back to approx_xyz
+Using PPP receiver XYZ: -2503040.4240 -3188233.3250 4908701.5430
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 28 sats, median L1 corr = 30243503.8 m
+SIGMA_PHI_F: Applied PPP correction, shape: (2880, 28)
+SIGMA_PHI_F: Using Butterworth filter with 3rd-order polynomial detrend
+Found gLAB at alternative location: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe
+Running gLAB: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\holb0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240830000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\ISD\workspace\shared\atx\igs20.atx -pre:dec 300 -pre:elevation 30 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB produced no valid output, falling back to approx_xyz
+Using PPP receiver XYZ: -2503040.4240 -3188233.3250 4908701.5430
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 25 sats, median L1 corr = 30057707.8 m
+SIGMA_PHI_F: Applied PPP correction, shape: (2880, 25)
+SIGMA_PHI_F: Using Butterworth filter with 3rd-order polynomial detrend
+Found gLAB at alternative location: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe
+Running gLAB: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\holb0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240830000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\ISD\workspace\shared\atx\igs20.atx -pre:dec 300 -pre:elevation 30 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB produced no valid output, falling back to approx_xyz
+Using PPP receiver XYZ: -2503040.4240 -3188233.3250 4908701.5430
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 26 sats, median L1 corr = 26305175.0 m
+SIGMA_PHI_F: Applied PPP correction, shape: (2880, 26)
+SIGMA_PHI_F: Using Butterworth filter with 3rd-order polynomial detrend
+Found gLAB at alternative location: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe
+Running gLAB: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\holb0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240830000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\ISD\workspace\shared\atx\igs20.atx -pre:dec 300 -pre:elevation 30 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB produced no valid output, falling back to approx_xyz
+Using PPP receiver XYZ: -2503040.4240 -3188233.3250 4908701.5430
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 32 sats, median L1 corr = 27292289.9 m
+SIGMA_PHI_F: Applied PPP correction, shape: (2880, 32)
+SIGMA_PHI_F: Using Butterworth filter with 3rd-order polynomial detrend
+Found gLAB at alternative location: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe
+Running gLAB: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\nano0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240830000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\ISD\workspace\shared\atx\igs20.atx -pre:dec 300 -pre:elevation 30 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB produced no valid output, falling back to approx_xyz
+Using PPP receiver XYZ: -2335726.7300 -3451608.3290 4812009.9710
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 28 sats, median L1 corr = 30446592.4 m
+SIGMA_PHI_F: Applied PPP correction, shape: (2880, 28)
+SIGMA_PHI_F: Using Butterworth filter with 3rd-order polynomial detrend
+Found gLAB at alternative location: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe
+Running gLAB: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\nano0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240830000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\ISD\workspace\shared\atx\igs20.atx -pre:dec 300 -pre:elevation 30 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB produced no valid output, falling back to approx_xyz
+Using PPP receiver XYZ: -2335726.7300 -3451608.3290 4812009.9710
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 25 sats, median L1 corr = 30057134.6 m
+SIGMA_PHI_F: Applied PPP correction, shape: (2880, 25)
+SIGMA_PHI_F: Using Butterworth filter with 3rd-order polynomial detrend
+Found gLAB at alternative location: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe
+Running gLAB: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\nano0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240830000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\ISD\workspace\shared\atx\igs20.atx -pre:dec 300 -pre:elevation 30 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB produced no valid output, falling back to approx_xyz
+Using PPP receiver XYZ: -2335726.7300 -3451608.3290 4812009.9710
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 26 sats, median L1 corr = 26303818.1 m
+SIGMA_PHI_F: Applied PPP correction, shape: (2880, 26)
+SIGMA_PHI_F: Using Butterworth filter with 3rd-order polynomial detrend
+Found gLAB at alternative location: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe
+Running gLAB: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\nano0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240830000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\ISD\workspace\shared\atx\igs20.atx -pre:dec 300 -pre:elevation 30 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB produced no valid output, falling back to approx_xyz
+Using PPP receiver XYZ: -2335726.7300 -3451608.3290 4812009.9710
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 32 sats, median L1 corr = 27294988.9 m
+SIGMA_PHI_F: Applied PPP correction, shape: (2880, 32)
+SIGMA_PHI_F: Using Butterworth filter with 3rd-order polynomial detrend
+Found gLAB at alternative location: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe
+Running gLAB: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\uclu0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240830000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\ISD\workspace\shared\atx\igs20.atx -pre:dec 300 -pre:elevation 30 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB produced no valid output, falling back to approx_xyz
+Using PPP receiver XYZ: -2440669.0420 -3416437.0620 4785136.8490
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 23 sats, median L1 corr = 29195959.0 m
+SIGMA_PHI_F: Applied PPP correction, shape: (2880, 23)
+SIGMA_PHI_F: Using Butterworth filter with 3rd-order polynomial detrend
+Found gLAB at alternative location: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe
+Running gLAB: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\uclu0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240830000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\ISD\workspace\shared\atx\igs20.atx -pre:dec 300 -pre:elevation 30 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB produced no valid output, falling back to approx_xyz
+Using PPP receiver XYZ: -2440669.0420 -3416437.0620 4785136.8490
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 25 sats, median L1 corr = 30056783.0 m
+SIGMA_PHI_F: Applied PPP correction, shape: (2880, 25)
+SIGMA_PHI_F: Using Butterworth filter with 3rd-order polynomial detrend
+Found gLAB at alternative location: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe
+Running gLAB: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\uclu0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240830000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\ISD\workspace\shared\atx\igs20.atx -pre:dec 300 -pre:elevation 30 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB produced no valid output, falling back to approx_xyz
+Using PPP receiver XYZ: -2440669.0420 -3416437.0620 4785136.8490
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 26 sats, median L1 corr = 26304436.3 m
+SIGMA_PHI_F: Applied PPP correction, shape: (2880, 26)
+SIGMA_PHI_F: Using Butterworth filter with 3rd-order polynomial detrend
+Found gLAB at alternative location: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe
+Running gLAB: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\uclu0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240830000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\ISD\workspace\shared\atx\igs20.atx -pre:dec 300 -pre:elevation 30 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB produced no valid output, falling back to approx_xyz
+Using PPP receiver XYZ: -2440669.0420 -3416437.0620 4785136.8490
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 32 sats, median L1 corr = 27293088.0 m
+SIGMA_PHI_F: Applied PPP correction, shape: (2880, 32)
+SIGMA_PHI_F: Using Butterworth filter with 3rd-order polynomial detrend
+Found gLAB at alternative location: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe
+Running gLAB: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\yel20840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240830000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\ISD\workspace\shared\atx\igs20.atx -pre:dec 300 -pre:elevation 30 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB produced no valid output, falling back to approx_xyz
+Using PPP receiver XYZ: -1224441.9728 -2689174.6284 5633660.3319
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 42 sats, median L1 corr = 30927616.9 m
+SIGMA_PHI_F: Applied PPP correction, shape: (2880, 42)
+SIGMA_PHI_F: Using Butterworth filter with 3rd-order polynomial detrend
+Found gLAB at alternative location: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe
+Running gLAB: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\yel20840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240830000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\ISD\workspace\shared\atx\igs20.atx -pre:dec 300 -pre:elevation 30 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB produced no valid output, falling back to approx_xyz
+Using PPP receiver XYZ: -1224441.9728 -2689174.6284 5633660.3319
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 25 sats, median L1 corr = 30075924.8 m
+SIGMA_PHI_F: Applied PPP correction, shape: (2880, 25)
+SIGMA_PHI_F: Using Butterworth filter with 3rd-order polynomial detrend
+Found gLAB at alternative location: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe
+Running gLAB: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\yel20840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240830000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\ISD\workspace\shared\atx\igs20.atx -pre:dec 300 -pre:elevation 30 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB produced no valid output, falling back to approx_xyz
+Using PPP receiver XYZ: -1224441.9728 -2689174.6284 5633660.3319
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 26 sats, median L1 corr = 26292187.1 m
+SIGMA_PHI_F: Applied PPP correction, shape: (2880, 26)
+SIGMA_PHI_F: Using Butterworth filter with 3rd-order polynomial detrend
+Found gLAB at alternative location: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe
+Running gLAB: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\yel20840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240830000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\ISD\workspace\shared\atx\igs20.atx -pre:dec 300 -pre:elevation 30 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB produced no valid output, falling back to approx_xyz
+Using PPP receiver XYZ: -1224441.9728 -2689174.6284 5633660.3319
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 32 sats, median L1 corr = 27315537.8 m
+SIGMA_PHI_F: Applied PPP correction, shape: (2880, 32)
+SIGMA_PHI_F: Using Butterworth filter with 3rd-order polynomial detrend
+Found gLAB at alternative location: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe
+Running gLAB: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\albh0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240830000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\示例数据\Northern_Canada\igs20.atx -pre:dec 300 -pre:elevation 30 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB produced no valid output, falling back to approx_xyz
+Using PPP receiver XYZ: -2341332.8800 -3539049.5100 4745791.3600
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+Found gLAB at alternative location: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe
+Running gLAB: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\albh0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240830000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\ISD\workspace\shared\atx\igs20.atx -pre:dec 300 -pre:elevation 30 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB produced no valid output, falling back to approx_xyz
+Using PPP receiver XYZ: -2341332.8800 -3539049.5100 4745791.3600
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 32 sats, median L1 corr = -13076.3 m
+SIGMA_PHI_F: Applied PPP correction, shape: (2880, 32)
+SIGMA_PHI_F: Using Butterworth filter with 3rd-order polynomial detrend
+Found gLAB at alternative location: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe
+Running gLAB: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\bamf0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240830000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\ISD\workspace\shared\atx\igs20.atx -pre:dec 300 -pre:elevation 30 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB produced no valid output, falling back to approx_xyz
+Using PPP receiver XYZ: -2420721.2000 -3439856.0610 4778532.6750
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 32 sats, median L1 corr = -13078.1 m
+SIGMA_PHI_F: Applied PPP correction, shape: (2880, 32)
+SIGMA_PHI_F: Using Butterworth filter with 3rd-order polynomial detrend
+Found gLAB at alternative location: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe
+Running gLAB: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\chwk0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240830000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\ISD\workspace\shared\atx\igs20.atx -pre:dec 300 -pre:elevation 30 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB produced no valid output, falling back to approx_xyz
+Using PPP receiver XYZ: -2215259.7300 -3543996.8300 4802098.7700
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 32 sats, median L1 corr = -13040.4 m
+SIGMA_PHI_F: Applied PPP correction, shape: (2880, 32)
+SIGMA_PHI_F: Using Butterworth filter with 3rd-order polynomial detrend
+Found gLAB at alternative location: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe
+Running gLAB: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\holb0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240830000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\ISD\workspace\shared\atx\igs20.atx -pre:dec 300 -pre:elevation 30 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB produced no valid output, falling back to approx_xyz
+Using PPP receiver XYZ: -2503040.4240 -3188233.3250 4908701.5430
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 32 sats, median L1 corr = -13072.9 m
+SIGMA_PHI_F: Applied PPP correction, shape: (2880, 32)
+SIGMA_PHI_F: Using Butterworth filter with 3rd-order polynomial detrend
+Found gLAB at alternative location: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe
+Running gLAB: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\nano0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240830000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\ISD\workspace\shared\atx\igs20.atx -pre:dec 300 -pre:elevation 30 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB produced no valid output, falling back to approx_xyz
+Using PPP receiver XYZ: -2335726.7300 -3451608.3290 4812009.9710
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 32 sats, median L1 corr = -13075.7 m
+SIGMA_PHI_F: Applied PPP correction, shape: (2880, 32)
+SIGMA_PHI_F: Using Butterworth filter with 3rd-order polynomial detrend
+Found gLAB at alternative location: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe
+Running gLAB: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\uclu0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240830000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\ISD\workspace\shared\atx\igs20.atx -pre:dec 300 -pre:elevation 30 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB produced no valid output, falling back to approx_xyz
+Using PPP receiver XYZ: -2440669.0420 -3416437.0620 4785136.8490
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 32 sats, median L1 corr = -13073.4 m
+SIGMA_PHI_F: Applied PPP correction, shape: (2880, 32)
+SIGMA_PHI_F: Using Butterworth filter with 3rd-order polynomial detrend
+Found gLAB at alternative location: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe
+Running gLAB: D:\Administrator\Desktop\study\Compitetion_kaifa\M_ISSION-master\M_ISSION-master\code_Data_processing\GETSIGMAPHI\PPPH\ErrorModelling\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\yel20840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240830000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\ISD\workspace\shared\atx\igs20.atx -pre:dec 300 -pre:elevation 30 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB produced no valid output, falling back to approx_xyz
+Using PPP receiver XYZ: -1224441.9728 -2689174.6284 5633660.3319
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 32 sats, median L1 corr = -13072.6 m
+SIGMA_PHI_F: Applied PPP correction, shape: (2880, 32)
+SIGMA_PHI_F: Using Butterworth filter with 3rd-order polynomial detrend
+Found bundled gLAB: D:\Administrator\Desktop\附件\ISD\src\isd\algorithms\ppp_model\gLAB.exe
+Selected SP3 for DOY 84: ['COD0MGXFIN_20240840000_01D_05M_ORB.SP3', 'COD0MGXFIN_20240850000_01D_05M_ORB.SP3']
+Running gLAB: D:\Administrator\Desktop\附件\ISD\src\isd\algorithms\ppp_model\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\albh0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240850000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\ISD\workspace\shared\atx\igs20.atx -pre:dec 300 -pre:elevation 20 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB PPP position: -2341333.1545 -3539049.5439 4745791.2394
+Using PPP receiver XYZ: -2341333.1545 -3539049.5439 4745791.2394
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 32 sats, median L1 corr = 27294450.8 m
+SIGMA_PHI_F: Applied PPP correction, shape: (2880, 32)
+SIGMA_PHI_F: Using Butterworth filter with 3rd-order polynomial detrend
+Found bundled gLAB: D:\Administrator\Desktop\附件\ISD\src\isd\algorithms\ppp_model\gLAB.exe
+Selected SP3 for DOY 84: ['COD0MGXFIN_20240840000_01D_05M_ORB.SP3', 'COD0MGXFIN_20240850000_01D_05M_ORB.SP3']
+Running gLAB: D:\Administrator\Desktop\附件\ISD\src\isd\algorithms\ppp_model\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\bamf0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240850000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\ISD\workspace\shared\atx\igs20.atx -pre:dec 300 -pre:elevation 20 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB PPP position: -2420721.4447 -3439856.1410 4778532.7257
+Using PPP receiver XYZ: -2420721.4447 -3439856.1410 4778532.7257
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 32 sats, median L1 corr = 27293873.6 m
+SIGMA_PHI_F: Applied PPP correction, shape: (2880, 32)
+SIGMA_PHI_F: Using Butterworth filter with 3rd-order polynomial detrend
+Found bundled gLAB: D:\Administrator\Desktop\附件\ISD\src\isd\algorithms\ppp_model\gLAB.exe
+Selected SP3 for DOY 84: ['COD0MGXFIN_20240840000_01D_05M_ORB.SP3', 'COD0MGXFIN_20240850000_01D_05M_ORB.SP3']
+Running gLAB: D:\Administrator\Desktop\附件\ISD\src\isd\algorithms\ppp_model\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\chwk0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240850000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\ISD\workspace\shared\atx\igs20.atx -pre:dec 300 -pre:elevation 20 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB PPP position: -2215260.0968 -3543996.8578 4802098.6151
+Using PPP receiver XYZ: -2215260.0968 -3543996.8578 4802098.6151
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 32 sats, median L1 corr = 27296681.4 m
+SIGMA_PHI_F: Applied PPP correction, shape: (2880, 32)
+SIGMA_PHI_F: Using Butterworth filter with 3rd-order polynomial detrend
+Found bundled gLAB: D:\Administrator\Desktop\附件\ISD\src\isd\algorithms\ppp_model\gLAB.exe
+Selected SP3 for DOY 84: ['COD0MGXFIN_20240840000_01D_05M_ORB.SP3', 'COD0MGXFIN_20240850000_01D_05M_ORB.SP3']
+Running gLAB: D:\Administrator\Desktop\附件\ISD\src\isd\algorithms\ppp_model\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\holb0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240850000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\ISD\workspace\shared\atx\igs20.atx -pre:dec 300 -pre:elevation 20 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB PPP position: -2503040.8214 -3188233.3393 4908701.3980
+Using PPP receiver XYZ: -2503040.8214 -3188233.3393 4908701.3980
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 32 sats, median L1 corr = 27292290.1 m
+SIGMA_PHI_F: Applied PPP correction, shape: (2880, 32)
+SIGMA_PHI_F: Using Butterworth filter with 3rd-order polynomial detrend
+Found bundled gLAB: D:\Administrator\Desktop\附件\ISD\src\isd\algorithms\ppp_model\gLAB.exe
+Selected SP3 for DOY 84: ['COD0MGXFIN_20240840000_01D_05M_ORB.SP3', 'COD0MGXFIN_20240850000_01D_05M_ORB.SP3']
+Running gLAB: D:\Administrator\Desktop\附件\ISD\src\isd\algorithms\ppp_model\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\nano0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240850000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\ISD\workspace\shared\atx\igs20.atx -pre:dec 300 -pre:elevation 20 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB PPP position: -2335727.0256 -3451608.3679 4812009.8698
+Using PPP receiver XYZ: -2335727.0256 -3451608.3679 4812009.8698
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 32 sats, median L1 corr = 27294988.9 m
+SIGMA_PHI_F: Applied PPP correction, shape: (2880, 32)
+SIGMA_PHI_F: Using Butterworth filter with 3rd-order polynomial detrend
+Found bundled gLAB: D:\Administrator\Desktop\附件\ISD\src\isd\algorithms\ppp_model\gLAB.exe
+Selected SP3 for DOY 84: ['COD0MGXFIN_20240840000_01D_05M_ORB.SP3', 'COD0MGXFIN_20240850000_01D_05M_ORB.SP3']
+Running gLAB: D:\Administrator\Desktop\附件\ISD\src\isd\algorithms\ppp_model\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\uclu0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240850000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\ISD\workspace\shared\atx\igs20.atx -pre:dec 300 -pre:elevation 20 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB PPP position: -2440669.1972 -3416437.1374 4785136.7944
+Using PPP receiver XYZ: -2440669.1972 -3416437.1374 4785136.7944
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 32 sats, median L1 corr = 27293088.1 m
+SIGMA_PHI_F: Applied PPP correction, shape: (2880, 32)
+SIGMA_PHI_F: Using Butterworth filter with 3rd-order polynomial detrend
+Found bundled gLAB: D:\Administrator\Desktop\附件\ISD\src\isd\algorithms\ppp_model\gLAB.exe
+Selected SP3 for DOY 84: ['COD0MGXFIN_20240840000_01D_05M_ORB.SP3', 'COD0MGXFIN_20240850000_01D_05M_ORB.SP3']
+Running gLAB: D:\Administrator\Desktop\附件\ISD\src\isd\algorithms\ppp_model\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\yel20840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240850000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\ISD\workspace\shared\atx\igs20.atx -pre:dec 300 -pre:elevation 20 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB PPP position: -1224442.2333 -2689174.7035 5633660.3641
+Using PPP receiver XYZ: -1224442.2333 -2689174.7035 5633660.3641
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 32 sats, median L1 corr = 27315537.8 m
+SIGMA_PHI_F: Applied PPP correction, shape: (2880, 32)
+SIGMA_PHI_F: Using Butterworth filter with 3rd-order polynomial detrend
+Found bundled gLAB: D:\Administrator\Desktop\附件\ISD\src\isd\algorithms\ppp_model\gLAB.exe
+Selected SP3 for DOY 84: ['COD0MGXFIN_20240840000_01D_05M_ORB.SP3', 'COD0MGXFIN_20240850000_01D_05M_ORB.SP3']
+Running gLAB: D:\Administrator\Desktop\附件\ISD\src\isd\algorithms\ppp_model\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\albh0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240850000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\示例数据\Northern_Canada\igs20.atx -pre:dec 300 -pre:elevation 20 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB PPP position: -2341333.1545 -3539049.5439 4745791.2394
+Using PPP receiver XYZ: -2341333.1545 -3539049.5439 4745791.2394
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 32 sats, median L1 corr = 27294450.8 m
+SIGMA_PHI_F: shape=(2880, 32), finite=28405, median_L4=0.0043 m, median_L1=0.2178 rad (conv=51.04)
+Found bundled gLAB: D:\Administrator\Desktop\附件\ISD\src\isd\algorithms\ppp_model\gLAB.exe
+Selected SP3 for DOY 84: ['COD0MGXFIN_20240840000_01D_05M_ORB.SP3', 'COD0MGXFIN_20240850000_01D_05M_ORB.SP3']
+Running gLAB: D:\Administrator\Desktop\附件\ISD\src\isd\algorithms\ppp_model\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\bamf0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240850000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\示例数据\Northern_Canada\igs20.atx -pre:dec 300 -pre:elevation 20 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB PPP position: -2420721.4447 -3439856.1410 4778532.7257
+Using PPP receiver XYZ: -2420721.4447 -3439856.1410 4778532.7257
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 32 sats, median L1 corr = 27293873.6 m
+SIGMA_PHI_F: shape=(2880, 32), finite=25002, median_L4=0.0046 m, median_L1=0.2361 rad (conv=51.04)
+Found bundled gLAB: D:\Administrator\Desktop\附件\ISD\src\isd\algorithms\ppp_model\gLAB.exe
+Selected SP3 for DOY 84: ['COD0MGXFIN_20240840000_01D_05M_ORB.SP3', 'COD0MGXFIN_20240850000_01D_05M_ORB.SP3']
+Running gLAB: D:\Administrator\Desktop\附件\ISD\src\isd\algorithms\ppp_model\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\chwk0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240850000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\示例数据\Northern_Canada\igs20.atx -pre:dec 300 -pre:elevation 20 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB PPP position: -2215260.0968 -3543996.8578 4802098.6151
+Using PPP receiver XYZ: -2215260.0968 -3543996.8578 4802098.6151
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 32 sats, median L1 corr = 27296681.4 m
+SIGMA_PHI_F: shape=(2880, 32), finite=24833, median_L4=0.0054 m, median_L1=0.2776 rad (conv=51.04)
+Found bundled gLAB: D:\Administrator\Desktop\附件\ISD\src\isd\algorithms\ppp_model\gLAB.exe
+Selected SP3 for DOY 84: ['COD0MGXFIN_20240840000_01D_05M_ORB.SP3', 'COD0MGXFIN_20240850000_01D_05M_ORB.SP3']
+Running gLAB: D:\Administrator\Desktop\附件\ISD\src\isd\algorithms\ppp_model\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\holb0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240850000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\示例数据\Northern_Canada\igs20.atx -pre:dec 300 -pre:elevation 20 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB PPP position: -2503040.8214 -3188233.3393 4908701.3980
+Using PPP receiver XYZ: -2503040.8214 -3188233.3393 4908701.3980
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 32 sats, median L1 corr = 27292290.1 m
+SIGMA_PHI_F: shape=(2880, 32), finite=34364, median_L4=0.0053 m, median_L1=0.2706 rad (conv=51.04)
+Found bundled gLAB: D:\Administrator\Desktop\附件\ISD\src\isd\algorithms\ppp_model\gLAB.exe
+Selected SP3 for DOY 84: ['COD0MGXFIN_20240840000_01D_05M_ORB.SP3', 'COD0MGXFIN_20240850000_01D_05M_ORB.SP3']
+Running gLAB: D:\Administrator\Desktop\附件\ISD\src\isd\algorithms\ppp_model\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\nano0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240850000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\示例数据\Northern_Canada\igs20.atx -pre:dec 300 -pre:elevation 20 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB PPP position: -2335727.0256 -3451608.3679 4812009.8698
+Using PPP receiver XYZ: -2335727.0256 -3451608.3679 4812009.8698
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 32 sats, median L1 corr = 27294988.9 m
+SIGMA_PHI_F: shape=(2880, 32), finite=31363, median_L4=0.0053 m, median_L1=0.2713 rad (conv=51.04)
+Found bundled gLAB: D:\Administrator\Desktop\附件\ISD\src\isd\algorithms\ppp_model\gLAB.exe
+Selected SP3 for DOY 84: ['COD0MGXFIN_20240840000_01D_05M_ORB.SP3', 'COD0MGXFIN_20240850000_01D_05M_ORB.SP3']
+Running gLAB: D:\Administrator\Desktop\附件\ISD\src\isd\algorithms\ppp_model\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\uclu0840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240850000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\示例数据\Northern_Canada\igs20.atx -pre:dec 300 -pre:elevation 20 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB PPP position: -2440669.1972 -3416437.1374 4785136.7944
+Using PPP receiver XYZ: -2440669.1972 -3416437.1374 4785136.7944
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+PPP correction computed: 2880 epochs x 32 sats, median L1 corr = 27293088.1 m
+SIGMA_PHI_F: shape=(2880, 32), finite=26783, median_L4=0.0038 m, median_L1=0.1943 rad (conv=51.04)
+Found bundled gLAB: D:\Administrator\Desktop\附件\ISD\src\isd\algorithms\ppp_model\gLAB.exe
+Selected SP3 for DOY 84: ['COD0MGXFIN_20240840000_01D_05M_ORB.SP3', 'COD0MGXFIN_20240850000_01D_05M_ORB.SP3']
+Running gLAB: D:\Administrator\Desktop\附件\ISD\src\isd\algorithms\ppp_model\gLAB.exe -input:obs D:\Administrator\Desktop\附件\示例数据\Northern_Canada\yel20840.24o -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240840000_01D_05M_ORB.SP3 -input:sp3 D:\Administrator\Desktop\附件\示例数据\Northern_Canada\COD0MGXFIN_20240850000_01D_05M_ORB.SP3 -input:ant D:\Administrator\Desktop\附件\示例数据\Northern_Canada\igs20.atx -pre:dec 300 -pre:elevation 20 -model:solidtides -filter:nav static -filter:trop -print:output
+gLAB PPP position: -1224442.2333 -2689174.7035 5633660.3641
+Using PPP receiver XYZ: -1224442.2333 -2689174.7035 5633660.3641
+Parsed CLK COD0MGXFIN_20240840000_01D_30S_CLK.CLK: 118 satellites, 2880 epochs, interval=30s
+Parsed ANTEX igs20.atx: 143 satellites, 1 receiver antennas
+SIGMA_PHI_F: shape=(2880, 32), finite=28405, median_L4=0.0043 m, median_L1=0.2176 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=25002, median_L4=0.0046 m, median_L1=0.2359 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=24833, median_L4=0.0054 m, median_L1=0.2776 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=34364, median_L4=0.0053 m, median_L1=0.2703 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=31363, median_L4=0.0053 m, median_L1=0.2717 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=26783, median_L4=0.0038 m, median_L1=0.1945 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=36290, median_L4=0.0391 m, median_L1=1.9980 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=28405, median_L4=0.0043 m, median_L1=0.2176 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=25002, median_L4=0.0046 m, median_L1=0.2359 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=24833, median_L4=0.0054 m, median_L1=0.2776 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=34364, median_L4=0.0053 m, median_L1=0.2703 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=31363, median_L4=0.0053 m, median_L1=0.2717 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=26783, median_L4=0.0038 m, median_L1=0.1945 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=36290, median_L4=0.0391 m, median_L1=1.9980 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=28405, median_L4=0.0043 m, median_L1=0.2176 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=25002, median_L4=0.0046 m, median_L1=0.2359 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=24833, median_L4=0.0054 m, median_L1=0.2776 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=34364, median_L4=0.0053 m, median_L1=0.2703 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=31363, median_L4=0.0053 m, median_L1=0.2717 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=26783, median_L4=0.0038 m, median_L1=0.1945 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=36290, median_L4=0.0391 m, median_L1=1.9980 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=28405, median_L4=0.0043 m, median_L1=0.2176 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=25002, median_L4=0.0046 m, median_L1=0.2359 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=24833, median_L4=0.0054 m, median_L1=0.2776 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=34364, median_L4=0.0053 m, median_L1=0.2703 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=31363, median_L4=0.0053 m, median_L1=0.2717 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=26783, median_L4=0.0038 m, median_L1=0.1945 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=36290, median_L4=0.0391 m, median_L1=1.9980 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=28355, median_L4=0.0043 m, median_L1=0.2171 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=24922, median_L4=0.0046 m, median_L1=0.2350 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=24719, median_L4=0.0054 m, median_L1=0.2764 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=33817, median_L4=0.0053 m, median_L1=0.2638 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=30613, median_L4=0.0053 m, median_L1=0.2620 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=26707, median_L4=0.0038 m, median_L1=0.1939 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=34478, median_L4=0.0391 m, median_L1=1.8797 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=28355, median_L4=0.0043 m, median_L1=0.2171 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=24922, median_L4=0.0046 m, median_L1=0.2350 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=24719, median_L4=0.0054 m, median_L1=0.2764 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=33817, median_L4=0.0053 m, median_L1=0.2638 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=30613, median_L4=0.0053 m, median_L1=0.2620 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=26707, median_L4=0.0038 m, median_L1=0.1939 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=34478, median_L4=0.0391 m, median_L1=1.8797 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=28355, median_L4=0.0043 m, median_L1=0.2171 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=24922, median_L4=0.0046 m, median_L1=0.2350 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=24719, median_L4=0.0054 m, median_L1=0.2764 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=33817, median_L4=0.0053 m, median_L1=0.2638 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=30613, median_L4=0.0053 m, median_L1=0.2620 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=26707, median_L4=0.0038 m, median_L1=0.1939 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=34478, median_L4=0.0391 m, median_L1=1.8797 rad (conv=51.04)
+Parsed 0 PRNs + 9 GLO PRNs from NAV file 9k04142FE.26G (v3)
+Using fallback NAV file: 9k04142FE.26G
+Parsed 7 PRNs + 0 GLO PRNs from NAV file 9k04142FE.26L (v3)
+Matched NAV file for GAL: 9k04142FE.26L
+Parsed 0 PRNs + 9 GLO PRNs from NAV file 9k04142FE.26G (v3)
+Matched NAV file for GLO: 9k04142FE.26G
+Parsed 9 PRNs + 0 GLO PRNs from NAV file 9k04142FE.26N (v3)
+Matched NAV file for GPS: 9k04142FE.26N
+Parsed 0 PRNs + 6 GLO PRNs from NAV file G005142FF.26G (v3)
+Using fallback NAV file: G005142FF.26G
+Parsed 7 PRNs + 0 GLO PRNs from NAV file G005142FF.26L (v3)
+Matched NAV file for GAL: G005142FF.26L
+Parsed 0 PRNs + 6 GLO PRNs from NAV file G005142FF.26G (v3)
+Matched NAV file for GLO: G005142FF.26G
+Parsed 10 PRNs + 0 GLO PRNs from NAV file G005142FF.26N (v3)
+Matched NAV file for GPS: G005142FF.26N
+Parsed 0 PRNs + 6 GLO PRNs from NAV file G005142FF.26G (v3)
+Using fallback NAV file: G005142FF.26G
+Parsed 7 PRNs + 0 GLO PRNs from NAV file G005142FF.26L (v3)
+Matched NAV file for GAL: G005142FF.26L
+Parsed 0 PRNs + 6 GLO PRNs from NAV file G005142FF.26G (v3)
+Matched NAV file for GLO: G005142FF.26G
+Parsed 10 PRNs + 0 GLO PRNs from NAV file G005142FF.26N (v3)
+Matched NAV file for GPS: G005142FF.26N
+Parsed 0 PRNs + 6 GLO PRNs from NAV file G005142FF.26G (v3)
+Using fallback NAV file: G005142FF.26G
+Parsed 7 PRNs + 0 GLO PRNs from NAV file G005142FF.26L (v3)
+Matched NAV file for GAL: G005142FF.26L
+Parsed 0 PRNs + 6 GLO PRNs from NAV file G005142FF.26G (v3)
+Matched NAV file for GLO: G005142FF.26G
+Parsed 10 PRNs + 0 GLO PRNs from NAV file G005142FF.26N (v3)
+Matched NAV file for GPS: G005142FF.26N
+Parsed 0 PRNs + 6 GLO PRNs from NAV file G005142FF.26G (v3)
+Using fallback NAV file: G005142FF.26G
+Parsed 7 PRNs + 0 GLO PRNs from NAV file G005142FF.26L (v3)
+Matched NAV file for GAL: G005142FF.26L
+Parsed 0 PRNs + 6 GLO PRNs from NAV file G005142FF.26G (v3)
+Matched NAV file for GLO: G005142FF.26G
+Parsed 10 PRNs + 0 GLO PRNs from NAV file G005142FF.26N (v3)
+Matched NAV file for GPS: G005142FF.26N
+Parsed 0 PRNs + 6 GLO PRNs from NAV file G005142FF.26G (v3)
+Using fallback NAV file: G005142FF.26G
+Parsed 7 PRNs + 0 GLO PRNs from NAV file G005142FF.26L (v3)
+Matched NAV file for GAL: G005142FF.26L
+Parsed 0 PRNs + 6 GLO PRNs from NAV file G005142FF.26G (v3)
+Matched NAV file for GLO: G005142FF.26G
+Parsed 10 PRNs + 0 GLO PRNs from NAV file G005142FF.26N (v3)
+Matched NAV file for GPS: G005142FF.26N
+Parsed 0 PRNs + 6 GLO PRNs from NAV file G005142FF.26G (v3)
+Using fallback NAV file: G005142FF.26G
+Parsed 7 PRNs + 0 GLO PRNs from NAV file G005142FF.26L (v3)
+Matched NAV file for GAL: G005142FF.26L
+Parsed 0 PRNs + 6 GLO PRNs from NAV file G005142FF.26G (v3)
+Matched NAV file for GLO: G005142FF.26G
+Parsed 10 PRNs + 0 GLO PRNs from NAV file G005142FF.26N (v3)
+Matched NAV file for GPS: G005142FF.26N
+Parsed 9 PRNs + 0 GLO PRNs from NAV file 4386142FE.26N (v3)
+Matched NAV file for GPS: 4386142FE.26N
+Parsed 0 PRNs + 8 GLO PRNs from NAV file 4386142FE.26G (v3)
+Matched NAV file for GLO: 4386142FE.26G
+Parsed 7 PRNs + 0 GLO PRNs from NAV file 4386142FE.26L (v3)
+Matched NAV file for GAL: 4386142FE.26L
+Parsed 0 PRNs + 8 GLO PRNs from NAV file 4386142FE.26G (v3)
+Using fallback NAV file: 4386142FE.26G
+Parsed 0 PRNs + 8 GLO PRNs from NAV file 4386142FE.26G (v3)
+Using fallback NAV file: 4386142FE.26G
+Parsed 9 PRNs + 0 GLO PRNs from NAV file 4386142FE.26N (v3)
+Matched NAV file for GPS: 4386142FE.26N
+Parsed 0 PRNs + 8 GLO PRNs from NAV file 4386142FE.26G (v3)
+Matched NAV file for GLO: 4386142FE.26G
+SIGMA_PHI_F: shape=(2880, 32), finite=28355, median_L4=0.0043 m, median_L1=0.2171 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=24922, median_L4=0.0046 m, median_L1=0.2350 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=24719, median_L4=0.0054 m, median_L1=0.2764 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=33817, median_L4=0.0053 m, median_L1=0.2638 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=30613, median_L4=0.0053 m, median_L1=0.2620 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=26707, median_L4=0.0038 m, median_L1=0.1939 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=34478, median_L4=0.0391 m, median_L1=1.8797 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=33437, median_L4=0.0363 m, median_L1=1.7622 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=23347, median_L4=0.0035 m, median_L1=0.1767 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=33817, median_L4=0.0053 m, median_L1=0.2638 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=30613, median_L4=0.0053 m, median_L1=0.2620 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=26707, median_L4=0.0038 m, median_L1=0.1939 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=34478, median_L4=0.0391 m, median_L1=1.8797 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=28355, median_L4=0.0043 m, median_L1=0.2171 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=24922, median_L4=0.0046 m, median_L1=0.2350 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=24719, median_L4=0.0054 m, median_L1=0.2764 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=33817, median_L4=0.0053 m, median_L1=0.2638 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=30613, median_L4=0.0053 m, median_L1=0.2620 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=26707, median_L4=0.0038 m, median_L1=0.1939 rad (conv=51.04)
+SIGMA_PHI_F: shape=(2880, 32), finite=34478, median_L4=0.0391 m, median_L1=1.8797 rad (conv=51.04)
+{"version": "003_risk_events", "event": "migration_applied", "timestamp": "2026-06-20T04:07:27.342269Z", "level": "info"}
+{"version": "004_regional_risk_events", "event": "migration_applied", "timestamp": "2026-06-20T04:30:30.999828Z", "level": "info"}
+{"version": "005_disturbance_processes", "event": "migration_applied", "timestamp": "2026-06-20T10:01:05.729354Z", "level": "info"}
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: '1D_15M_'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: '1D_15M_'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: '1D_15M_'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: '1D_15M_'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: '1D_15M_'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: '1D_15M_'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: '1D_15M_'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: '1D_15M_'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: '1D_15M_'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: '1D_15M_'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: '1D_15M_'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: '1D_15M_'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: '1D_15M_'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: '1D_15M_'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: '1D_15M_'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: '1D_15M_'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: '1D_15M_'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: '1D_15M_'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: '1D_15M_'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: '1D_15M_'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: '1D_15M_'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: '1D_15M_'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: '1D_15M_'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: '1D_15M_'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: '1D_15M_'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: '1D_15M_'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: '1D_15M_'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+Parsed 114 PRNs + 25 GLO PRNs from NAV file BRDC00IGS_R_20250010000_01D_MN.rnx (v3)
+Using fallback NAV file: BRDC00IGS_R_20250010000_01D_MN.rnx
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'
+SP3 elevation computation failed: invalid literal for int() with base 10: 'D_15M_O'

@@ -1,0 +1,419 @@
+{
+  "task": {
+    "id": "task_1781373740389_6hd458",
+    "project_id": "proj_1781373720185_volqfz",
+    "name": "Canada_north 计算任务",
+    "status": "COMPLETED",
+    "task_type": "SINGLE",
+    "chain_level": "DEGRADED",
+    "sampling_mode": "STANDARD_30S",
+    "config": {
+      "project_id": "proj_1781373720185_volqfz",
+      "station_ids": [
+        "ALBH",
+        "BAMF",
+        "CHWK",
+        "HOLB",
+        "NANO",
+        "UCLU",
+        "YEL2"
+      ],
+      "date_range": {
+        "start": "2024-03-24",
+        "end": "2024-03-24"
+      },
+      "systems": [
+        "GPS"
+      ],
+      "metrics": [
+        "ROTI",
+        "AATR",
+        "IAATR",
+        "DIXSG",
+        "SIGMA_PHI_F",
+        "S4C"
+      ],
+      "chain_level": "DEGRADED",
+      "sampling_mode": "STANDARD_30S",
+      "output_path": "workspace/outputs/proj_1781373720185_volqfz",
+      "parallelism": 2,
+      "enable_intermediate_save": true,
+      "enable_intermediate_preview": true,
+      "enable_nav_fallback": false,
+      "enable_experimental_sigma_phi_f": false,
+      "parameter_source": "auto",
+      "threshold_source": "auto",
+      "source_template_id": null,
+      "provider_metadata": {
+        "stationProviders": {
+          "ALBH": {
+            "coordinateSource": "RINEX_APPROX",
+            "coordinateAvailable": true,
+            "coordinateFormalReady": false,
+            "coordinateProvider": "BasicPreciseCoordinateProvider",
+            "coordinateDetail": "rinex approximate coordinates",
+            "antennaSource": "ATX_FILE",
+            "antennaAvailable": true,
+            "antennaFormalReady": true,
+            "antennaProvider": "BasicAntennaCorrectionProvider",
+            "antennaDetail": "global atx file available",
+            "obsPathsByDate": {
+              "2024-03-24": "D:\\Administrator\\Desktop\\附件\\示例数据\\Northern_Canada\\albh0840.24o"
+            },
+            "obsPath": "D:\\Administrator\\Desktop\\附件\\示例数据\\Northern_Canada\\albh0840.24o"
+          },
+          "BAMF": {
+            "coordinateSource": "RINEX_APPROX",
+            "coordinateAvailable": true,
+            "coordinateFormalReady": false,
+            "coordinateProvider": "BasicPreciseCoordinateProvider",
+            "coordinateDetail": "rinex approximate coordinates",
+            "antennaSource": "ATX_FILE",
+            "antennaAvailable": true,
+            "antennaFormalReady": true,
+            "antennaProvider": "BasicAntennaCorrectionProvider",
+            "antennaDetail": "global atx file available",
+            "obsPathsByDate": {
+              "2024-03-24": "D:\\Administrator\\Desktop\\附件\\示例数据\\Northern_Canada\\bamf0840.24o"
+            },
+            "obsPath": "D:\\Administrator\\Desktop\\附件\\示例数据\\Northern_Canada\\bamf0840.24o"
+          },
+          "CHWK": {
+            "coordinateSource": "RINEX_APPROX",
+            "coordinateAvailable": true,
+            "coordinateFormalReady": false,
+            "coordinateProvider": "BasicPreciseCoordinateProvider",
+            "coordinateDetail": "rinex approximate coordinates",
+            "antennaSource": "ATX_FILE",
+            "antennaAvailable": true,
+            "antennaFormalReady": true,
+            "antennaProvider": "BasicAntennaCorrectionProvider",
+            "antennaDetail": "global atx file available",
+            "obsPathsByDate": {
+              "2024-03-24": "D:\\Administrator\\Desktop\\附件\\示例数据\\Northern_Canada\\chwk0840.24o"
+            },
+            "obsPath": "D:\\Administrator\\Desktop\\附件\\示例数据\\Northern_Canada\\chwk0840.24o"
+          },
+          "HOLB": {
+            "coordinateSource": "RINEX_APPROX",
+            "coordinateAvailable": true,
+            "coordinateFormalReady": false,
+            "coordinateProvider": "BasicPreciseCoordinateProvider",
+            "coordinateDetail": "rinex approximate coordinates",
+            "antennaSource": "ATX_FILE",
+            "antennaAvailable": true,
+            "antennaFormalReady": true,
+            "antennaProvider": "BasicAntennaCorrectionProvider",
+            "antennaDetail": "global atx file available",
+            "obsPathsByDate": {
+              "2024-03-24": "D:\\Administrator\\Desktop\\附件\\示例数据\\Northern_Canada\\holb0840.24o"
+            },
+            "obsPath": "D:\\Administrator\\Desktop\\附件\\示例数据\\Northern_Canada\\holb0840.24o"
+          },
+          "NANO": {
+            "coordinateSource": "RINEX_APPROX",
+            "coordinateAvailable": true,
+            "coordinateFormalReady": false,
+            "coordinateProvider": "BasicPreciseCoordinateProvider",
+            "coordinateDetail": "rinex approximate coordinates",
+            "antennaSource": "ATX_FILE",
+            "antennaAvailable": true,
+            "antennaFormalReady": true,
+            "antennaProvider": "BasicAntennaCorrectionProvider",
+            "antennaDetail": "global atx file available",
+            "obsPathsByDate": {
+              "2024-03-24": "D:\\Administrator\\Desktop\\附件\\示例数据\\Northern_Canada\\nano0840.24o"
+            },
+            "obsPath": "D:\\Administrator\\Desktop\\附件\\示例数据\\Northern_Canada\\nano0840.24o"
+          },
+          "UCLU": {
+            "coordinateSource": "RINEX_APPROX",
+            "coordinateAvailable": true,
+            "coordinateFormalReady": false,
+            "coordinateProvider": "BasicPreciseCoordinateProvider",
+            "coordinateDetail": "rinex approximate coordinates",
+            "antennaSource": "ATX_FILE",
+            "antennaAvailable": true,
+            "antennaFormalReady": true,
+            "antennaProvider": "BasicAntennaCorrectionProvider",
+            "antennaDetail": "global atx file available",
+            "obsPathsByDate": {
+              "2024-03-24": "D:\\Administrator\\Desktop\\附件\\示例数据\\Northern_Canada\\uclu0840.24o"
+            },
+            "obsPath": "D:\\Administrator\\Desktop\\附件\\示例数据\\Northern_Canada\\uclu0840.24o"
+          },
+          "YEL2": {
+            "coordinateSource": "RINEX_APPROX",
+            "coordinateAvailable": true,
+            "coordinateFormalReady": false,
+            "coordinateProvider": "BasicPreciseCoordinateProvider",
+            "coordinateDetail": "rinex approximate coordinates",
+            "antennaSource": "ATX_FILE",
+            "antennaAvailable": true,
+            "antennaFormalReady": true,
+            "antennaProvider": "BasicAntennaCorrectionProvider",
+            "antennaDetail": "global atx file available",
+            "obsPathsByDate": {
+              "2024-03-24": "D:\\Administrator\\Desktop\\附件\\示例数据\\Northern_Canada\\yel20840.24o"
+            },
+            "obsPath": "D:\\Administrator\\Desktop\\附件\\示例数据\\Northern_Canada\\yel20840.24o"
+          }
+        },
+        "dateProviders": {
+          "2024-03-24": {
+            "orbitClockSource": "SP3_CLK",
+            "orbitClockAvailable": true,
+            "orbitClockFormalReady": true,
+            "orbitClockProvider": "BasicOrbitClockCorrectionProvider",
+            "orbitClockDetail": "both SP3 and CLK available",
+            "sp3Paths": [
+              "D:\\Administrator\\Desktop\\附件\\示例数据\\Northern_Canada\\COD0MGXFIN_20240830000_01D_05M_ORB.SP3",
+              "D:\\Administrator\\Desktop\\附件\\示例数据\\Northern_Canada\\COD0MGXFIN_20240840000_01D_05M_ORB.SP3",
+              "D:\\Administrator\\Desktop\\附件\\示例数据\\Northern_Canada\\COD0MGXFIN_20240850000_01D_05M_ORB.SP3"
+            ],
+            "clkPaths": [
+              "D:\\Administrator\\Desktop\\附件\\示例数据\\Northern_Canada\\COD0MGXFIN_20240840000_01D_30S_CLK.CLK"
+            ],
+            "atxPath": "D:\\Administrator\\Desktop\\附件\\ISD\\workspace\\shared\\atx\\igs20.atx"
+          }
+        },
+        "filePaths": [
+          "D:\\Administrator\\Desktop\\附件\\示例数据\\Northern_Canada\\COD0MGXFIN_20240830000_01D_05M_ORB.SP3",
+          "D:\\Administrator\\Desktop\\附件\\示例数据\\Northern_Canada\\COD0MGXFIN_20240840000_01D_05M_ORB.SP3",
+          "D:\\Administrator\\Desktop\\附件\\示例数据\\Northern_Canada\\COD0MGXFIN_20240840000_01D_30S_CLK.CLK",
+          "D:\\Administrator\\Desktop\\附件\\示例数据\\Northern_Canada\\COD0MGXFIN_20240850000_01D_05M_ORB.SP3",
+          "D:\\Administrator\\Desktop\\附件\\示例数据\\Northern_Canada\\albh0840.24o",
+          "D:\\Administrator\\Desktop\\附件\\示例数据\\Northern_Canada\\bamf0840.24o",
+          "D:\\Administrator\\Desktop\\附件\\示例数据\\Northern_Canada\\chwk0840.24o",
+          "D:\\Administrator\\Desktop\\附件\\示例数据\\Northern_Canada\\holb0840.24o",
+          "D:\\Administrator\\Desktop\\附件\\ISD\\workspace\\shared\\atx\\igs20.atx",
+          "D:\\Administrator\\Desktop\\附件\\示例数据\\Northern_Canada\\igs20.atx",
+          "D:\\Administrator\\Desktop\\附件\\示例数据\\Northern_Canada\\nano0840.24o",
+          "D:\\Administrator\\Desktop\\附件\\示例数据\\Northern_Canada\\uclu0840.24o",
+          "D:\\Administrator\\Desktop\\附件\\示例数据\\Northern_Canada\\yel20840.24o"
+        ],
+        "allCoordinateAvailable": true,
+        "allCoordinateFormalReady": false,
+        "allOrbitAvailable": true,
+        "allOrbitFormalReady": true,
+        "allAntennaAvailable": true,
+        "allAntennaFormalReady": true,
+        "approxStations": [
+          "ALBH",
+          "BAMF",
+          "CHWK",
+          "HOLB",
+          "NANO",
+          "UCLU",
+          "YEL2"
+        ],
+        "providerChainHint": "DEGRADED",
+        "providerSummaryText": "coordProvider=BasicPreciseCoordinateProvider,orbitClockProvider=BasicOrbitClockCorrectionProvider,antennaProvider=BasicAntennaCorrectionProvider,chainHint=DEGRADED"
+      },
+      "receiver_threshold_preset": null,
+      "threshold_config": [],
+      "algorithm_config": {
+        "cutoff_elevation_deg": 30.0,
+        "min_arc_epochs": 10,
+        "roti_window_min": 5,
+        "sigma_phi_f_window_min": 5,
+        "butterworth_order": 6,
+        "butterworth_low_hz": 0.001,
+        "butterworth_high_hz": 0.015,
+        "force_polynomial_detrend": true,
+        "polynomial_detrend_override": false,
+        "ppp_fallback_strategy": "ALLOW_WARNING",
+        "mapping_function": "SLM",
+        "cycle_slip": {
+          "hmw_sigma_factor": 5.0,
+          "window_size": 30,
+          "auto_repair": true
+        },
+        "dixsg": {
+          "sensitivity_levels": 8,
+          "sensitivity_first": 50.0,
+          "sensitivity_step": 50.0,
+          "sensitivity_min": 0.1,
+          "sensitivity_max": 1.0,
+          "max_distance_km": 1000.0,
+          "min_distance_km": 10.0,
+          "grid_size_deg": 1.0,
+          "lon_range": [
+            -134.96207150415285,
+            -107.65377139873472
+          ],
+          "lat_range": [
+            41.34401201439074,
+            69.52709084610724
+          ]
+        },
+        "sigma_phi_f": {
+          "frequency_pairs": {}
+        },
+        "s4c": {
+          "n_trend": 60,
+          "l_stat": 60
+        },
+        "regional_roti": {
+          "lat_min": -90.0,
+          "lat_max": 90.0,
+          "lon_min": -180.0,
+          "lon_max": 180.0,
+          "lat_resolution": 1.0,
+          "lon_resolution": 1.0,
+          "time_resolution_hours": 1
+        }
+      }
+    },
+    "created_at": "2026-06-13T18:02:20Z",
+    "started_at": "2026-06-13T18:02:20Z",
+    "finished_at": "2026-06-13T18:02:56Z",
+    "created_from_template_id": null,
+    "summary": null,
+    "latest_error": null,
+    "snapshot_path": "D:\\Administrator\\Desktop\\附件\\ISD\\workspace\\projects\\proj_1781373720185_volqfz\\tasks\\task_1781373740389_6hd458\\snapshot.json"
+  },
+  "subTasks": [
+    {
+      "id": "sub_1781373740389_9z91ve",
+      "task_id": "task_1781373740389_6hd458",
+      "station_id": "ALBH",
+      "date": "2024-03-24",
+      "system": "GPS",
+      "metric_keys": [
+        "ROTI",
+        "AATR",
+        "IAATR",
+        "DIXSG",
+        "SIGMA_PHI_F",
+        "S4C"
+      ],
+      "status": "COMPLETED",
+      "current_step_key": "s4c_compute",
+      "duration_ms": null,
+      "error_message": null
+    },
+    {
+      "id": "sub_1781373740389_wh1ol5",
+      "task_id": "task_1781373740389_6hd458",
+      "station_id": "BAMF",
+      "date": "2024-03-24",
+      "system": "GPS",
+      "metric_keys": [
+        "ROTI",
+        "AATR",
+        "IAATR",
+        "DIXSG",
+        "SIGMA_PHI_F",
+        "S4C"
+      ],
+      "status": "COMPLETED",
+      "current_step_key": "s4c_compute",
+      "duration_ms": null,
+      "error_message": null
+    },
+    {
+      "id": "sub_1781373740389_5ya9jp",
+      "task_id": "task_1781373740389_6hd458",
+      "station_id": "CHWK",
+      "date": "2024-03-24",
+      "system": "GPS",
+      "metric_keys": [
+        "ROTI",
+        "AATR",
+        "IAATR",
+        "DIXSG",
+        "SIGMA_PHI_F",
+        "S4C"
+      ],
+      "status": "COMPLETED",
+      "current_step_key": "s4c_compute",
+      "duration_ms": null,
+      "error_message": null
+    },
+    {
+      "id": "sub_1781373740389_9na78u",
+      "task_id": "task_1781373740389_6hd458",
+      "station_id": "HOLB",
+      "date": "2024-03-24",
+      "system": "GPS",
+      "metric_keys": [
+        "ROTI",
+        "AATR",
+        "IAATR",
+        "DIXSG",
+        "SIGMA_PHI_F",
+        "S4C"
+      ],
+      "status": "COMPLETED",
+      "current_step_key": "s4c_compute",
+      "duration_ms": null,
+      "error_message": null
+    },
+    {
+      "id": "sub_1781373740389_rx6bdv",
+      "task_id": "task_1781373740389_6hd458",
+      "station_id": "NANO",
+      "date": "2024-03-24",
+      "system": "GPS",
+      "metric_keys": [
+        "ROTI",
+        "AATR",
+        "IAATR",
+        "DIXSG",
+        "SIGMA_PHI_F",
+        "S4C"
+      ],
+      "status": "COMPLETED",
+      "current_step_key": "s4c_compute",
+      "duration_ms": null,
+      "error_message": null
+    },
+    {
+      "id": "sub_1781373740389_vm3hxz",
+      "task_id": "task_1781373740389_6hd458",
+      "station_id": "UCLU",
+      "date": "2024-03-24",
+      "system": "GPS",
+      "metric_keys": [
+        "ROTI",
+        "AATR",
+        "IAATR",
+        "DIXSG",
+        "SIGMA_PHI_F",
+        "S4C"
+      ],
+      "status": "COMPLETED",
+      "current_step_key": "s4c_compute",
+      "duration_ms": null,
+      "error_message": null
+    },
+    {
+      "id": "sub_1781373740389_wslrx0",
+      "task_id": "task_1781373740389_6hd458",
+      "station_id": "YEL2",
+      "date": "2024-03-24",
+      "system": "GPS",
+      "metric_keys": [
+        "ROTI",
+        "AATR",
+        "IAATR",
+        "DIXSG",
+        "SIGMA_PHI_F",
+        "S4C"
+      ],
+      "status": "COMPLETED",
+      "current_step_key": "s4c_compute",
+      "duration_ms": null,
+      "error_message": null
+    }
+  ],
+  "runtime": {
+    "stage": "finished",
+    "progress": 1.0,
+    "done": 42,
+    "total": 42,
+    "updatedAt": "2026-06-13T18:02:56Z",
+    "logFilePath": "D:\\Administrator\\Desktop\\附件\\ISD\\workspace\\projects\\proj_1781373720185_volqfz\\tasks\\task_1781373740389_6hd458\\logs\\runtime.log.jsonl"
+  }
+}

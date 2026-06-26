@@ -1,0 +1,25 @@
+{
+  "timestampUtc": "2026-06-13T06:37:35.159185+00:00",
+  "source": "thread_Thread-1 (_run)",
+  "appVersion": "0.1.0",
+  "pythonVersion": "3.14.4 (tags/v3.14.4:23116f9, Apr  7 2026, 14:10:54) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.22621-SP0",
+  "pid": 1588,
+  "exceptionType": "FileNotFoundError",
+  "message": "[Errno 2] No such file or directory: 'D:\\\\Administrator\\\\Desktop\\\\附件\\\\ISD\\\\workspace\\\\projects\\\\proj_1781332510214_myfv8o\\\\tasks\\\\task_1781332530233_livttq\\\\intermediate\\\\sub_1781332530233_gh6m6k_SIGMA_PHI_F.json'",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\threading.py\", line 1082, in _bootstrap_inner\n    self._context.run(self.run)\n    ~~~~~~~~~~~~~~~~~^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\threading.py\", line 1024, in run\n    self._target(*self._args, **self._kwargs)\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Administrator\\Desktop\\附件\\ISD\\src\\isd\\workers\\task_worker.py\", line 186, in _run\n    data_path, stats, artifact_path = self._compute_metric(\n                                      ~~~~~~~~~~~~~~~~~~~~^\n        runtime,\n        ^^^^^^^^\n    ...<3 lines>...\n        rinex_metric_cache=rinex_metric_cache,\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"D:\\Administrator\\Desktop\\附件\\ISD\\src\\isd\\workers\\task_worker.py\", line 463, in _compute_metric\n    artifact.write_text(\n    ~~~~~~~~~~~~~~~~~~~^\n        json.dumps(\n        ^^^^^^^^^^^\n    ...<9 lines>...\n        encoding='utf-8',\n        ^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\pathlib\\__init__.py\", line 809, in write_text\n    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\pathlib\\__init__.py\", line 771, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'D:\\\\Administrator\\\\Desktop\\\\附件\\\\ISD\\\\workspace\\\\projects\\\\proj_1781332510214_myfv8o\\\\tasks\\\\task_1781332530233_livttq\\\\intermediate\\\\sub_1781332530233_gh6m6k_SIGMA_PHI_F.json'\n",
+  "context": {
+    "startup": {
+      "workspaceRoot": "D:\\Administrator\\Desktop\\附件\\ISD\\workspace",
+      "databasePath": "D:\\Administrator\\Desktop\\附件\\ISD\\workspace\\isd.sqlite3",
+      "stateFilePath": "D:\\Administrator\\Desktop\\附件\\ISD\\workspace\\runtime\\startup_state.json",
+      "appVersion": "0.1.0",
+      "installId": "a6909283-bac9-4490-9dee-47a553c9fba3",
+      "firstRun": false,
+      "upgradeDetected": false,
+      "previousVersion": "0.1.0",
+      "dbBackupPath": null,
+      "startedAt": "2026-06-13T06:32:49.298613+00:00"
+    }
+  }
+}

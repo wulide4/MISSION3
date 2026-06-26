@@ -1,0 +1,234 @@
+{
+  "schema_version": "1.0",
+  "package_type": "event",
+  "task": {
+    "task_name": "0621 · 标准扰动分析",
+    "analysis_status": "已完成",
+    "station_count": 9,
+    "obs_file_count": 27,
+    "result_count": 44,
+    "time_range": "2025-01-01"
+  },
+  "event": {
+    "event_type": "regional_event",
+    "risk_level": "中风险",
+    "confidence": 0.85,
+    "start_time": "09:46",
+    "end_time": "10:41",
+    "stations": [
+      "SHAO",
+      "WUHN"
+    ],
+    "trigger_metrics": [
+      "S4C",
+      "ROTI",
+      "IAATR"
+    ]
+  },
+  "deterministic_conclusion": {
+    "summary": "SHAO、WUHN 在 09:46—10:41 检出中风险区域电离层扰动关注事件。",
+    "regional_support": "2 个站点参与区域融合。",
+    "decision_source": "确定性规则与证据链"
+  },
+  "evidence": [
+    {
+      "evidence_id": "EV-001",
+      "metric": "S4C",
+      "metric_label": "S4C（SNR 波动代理）",
+      "station": "WUHN",
+      "peak": 0.4305,
+      "threshold": 0.25,
+      "exceedance_ratio": 1.722,
+      "weight": 0.3,
+      "source": "risk_evidence",
+      "s4c_proxy": true
+    },
+    {
+      "evidence_id": "EV-002",
+      "metric": "ROTI",
+      "metric_label": "ROTI",
+      "station": "WUHN",
+      "peak": 3.6017,
+      "threshold": 0.5,
+      "exceedance_ratio": 7.2034,
+      "weight": 0.2,
+      "source": "risk_evidence",
+      "s4c_proxy": false
+    },
+    {
+      "evidence_id": "EV-003",
+      "metric": "IAATR",
+      "metric_label": "IAATR",
+      "station": "WUHN",
+      "peak": 4.7617,
+      "threshold": 0.2,
+      "exceedance_ratio": 23.8086,
+      "weight": 0.1,
+      "source": "risk_evidence",
+      "s4c_proxy": false
+    },
+    {
+      "evidence_id": "EV-004",
+      "metric": "S4C",
+      "metric_label": "S4C（SNR 波动代理）",
+      "station": "SHAO",
+      "peak": 0.9901,
+      "threshold": 0.25,
+      "exceedance_ratio": 3.9605,
+      "weight": 0.3,
+      "source": "risk_evidence",
+      "s4c_proxy": true
+    },
+    {
+      "evidence_id": "EV-005",
+      "metric": "ROTI",
+      "metric_label": "ROTI",
+      "station": "SHAO",
+      "peak": 3.0662,
+      "threshold": 0.5,
+      "exceedance_ratio": 6.1324,
+      "weight": 0.2,
+      "source": "risk_evidence",
+      "s4c_proxy": false
+    },
+    {
+      "evidence_id": "EV-006",
+      "metric": "IAATR",
+      "metric_label": "IAATR",
+      "station": "SHAO",
+      "peak": 3.9201,
+      "threshold": 0.2,
+      "exceedance_ratio": 19.6004,
+      "weight": 0.1,
+      "source": "risk_evidence",
+      "s4c_proxy": false
+    }
+  ],
+  "metric_series_summary": [
+    {
+      "metric": "S4C",
+      "metric_label": "S4C（SNR 波动代理）",
+      "station": "WUHN",
+      "window": "event",
+      "p95": 0.2387,
+      "max": 0.5816,
+      "mean": 0.0953,
+      "result_missing_ratio": 0.8281,
+      "valid_samples": 14742,
+      "effective_metric_satellites": 5.16,
+      "threshold": 0.25,
+      "exceedance_ratio": 2.3264,
+      "degraded_note": "当前结果时间索引无法可靠映射到事件窗口，已显示全日统计摘要。"
+    },
+    {
+      "metric": "ROTI",
+      "metric_label": "ROTI",
+      "station": "WUHN",
+      "window": "event",
+      "p95": 0.3797,
+      "max": 3.6017,
+      "mean": 0.127,
+      "result_missing_ratio": 0.7691,
+      "valid_samples": 19949,
+      "effective_metric_satellites": 6.93,
+      "threshold": 0.5,
+      "exceedance_ratio": 7.2034,
+      "degraded_note": "当前结果时间索引无法可靠映射到事件窗口，已显示全日统计摘要。"
+    },
+    {
+      "metric": "IAATR",
+      "metric_label": "IAATR",
+      "station": "WUHN",
+      "window": "event",
+      "p95": 0.8608,
+      "max": 4.7617,
+      "mean": 0.0182,
+      "result_missing_ratio": 0.7742,
+      "valid_samples": 19364,
+      "effective_metric_satellites": 6.78,
+      "threshold": 0.2,
+      "exceedance_ratio": 23.8085,
+      "degraded_note": "当前结果时间索引无法可靠映射到事件窗口，已显示全日统计摘要。"
+    },
+    {
+      "metric": "S4C",
+      "metric_label": "S4C（SNR 波动代理）",
+      "station": "SHAO",
+      "window": "event",
+      "p95": 0.1678,
+      "max": 0.9901,
+      "mean": 0.0358,
+      "result_missing_ratio": 0.8762,
+      "valid_samples": 11409,
+      "effective_metric_satellites": 3.96,
+      "threshold": 0.25,
+      "exceedance_ratio": 3.9604,
+      "degraded_note": "当前结果时间索引无法可靠映射到事件窗口，已显示全日统计摘要。"
+    },
+    {
+      "metric": "ROTI",
+      "metric_label": "ROTI",
+      "station": "SHAO",
+      "window": "event",
+      "p95": 0.3132,
+      "max": 3.0662,
+      "mean": 0.1154,
+      "result_missing_ratio": 0.8438,
+      "valid_samples": 14395,
+      "effective_metric_satellites": 5.0,
+      "threshold": 0.5,
+      "exceedance_ratio": 6.1324,
+      "degraded_note": "当前结果时间索引无法可靠映射到事件窗口，已显示全日统计摘要。"
+    },
+    {
+      "metric": "IAATR",
+      "metric_label": "IAATR",
+      "station": "SHAO",
+      "window": "event",
+      "p95": 0.9477,
+      "max": 3.9201,
+      "mean": 0.0481,
+      "result_missing_ratio": 0.8592,
+      "valid_samples": 12974,
+      "effective_metric_satellites": 4.5,
+      "threshold": 0.2,
+      "exceedance_ratio": 19.6005,
+      "degraded_note": "当前结果时间索引无法可靠映射到事件窗口，已显示全日统计摘要。"
+    }
+  ],
+  "observation_impact": {
+    "scope": "指标结果层面",
+    "supporting_stations": [
+      "SHAO",
+      "WUHN"
+    ],
+    "result_missing_ratio": "83%",
+    "valid_samples": 92833,
+    "effective_metric_satellites": 5.39,
+    "trigger_strength": "IAATR 超阈 23.8086 倍，IAATR 超阈 19.6004 倍，ROTI 超阈 7.2034 倍",
+    "statement": "该结果反映指标结果层面的多站支持与扰动风险，不等同于定位误差。建议对该区域和时段内的 CORS 站网观测质量进行复核。"
+  },
+  "spatial_context": {
+    "available_layers": [
+      "测站分布",
+      "站点事件风险",
+      "ROTI 测站统计",
+      "DIXSG 网格",
+      "IPP 覆盖点",
+      "观测支持度"
+    ],
+    "selected_layer_notes": [],
+    "regional_support_area": "区域事件范围为多站支持范围，不代表精确扰动边界。"
+  },
+  "limitations": [
+    "结果缺失率基于指标结果序列统计，不等同于原始观测缺失率。",
+    "当前版本未接入定位解算结果，暂不量化定位误差。",
+    "S4C 为 SNR 波动代理指标，不等同于专业闪烁接收机输出的标准 S4。",
+    "区域事件范围为多站支持范围，不代表精确扰动边界。"
+  ],
+  "provenance": {
+    "generated_at": "2026-06-21T12:45:20.963076Z",
+    "rule_version": "rules-v1",
+    "source": "ISD deterministic analysis"
+  }
+}

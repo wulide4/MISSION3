@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>闪烁指数监测报告</title>
+<style>
+  body {
+    font-family: "Microsoft YaHei", "SimHei", "Helvetica Neue", Arial, sans-serif;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+    color: #333;
+    line-height: 1.6;
+  }
+  h1 {
+    text-align: center;
+    color: #1a5276;
+    border-bottom: 3px solid #2980b9;
+    padding-bottom: 12px;
+    margin-bottom: 8px;
+  }
+  .subtitle {
+    text-align: center;
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 30px;
+  }
+  h2 {
+    color: #2c3e50;
+    border-left: 4px solid #2980b9;
+    padding-left: 10px;
+    margin-top: 30px;
+  }
+  h3 {
+    color: #34495e;
+    margin-top: 20px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px 0 20px 0;
+    font-size: 14px;
+  }
+  th, td {
+    border: 1px solid #bdc3c7;
+    padding: 8px 12px;
+    text-align: left;
+  }
+  th {
+    background-color: #2980b9;
+    color: white;
+    font-weight: bold;
+  }
+  tr:nth-child(even) { background-color: #f2f8fc; }
+  td.label {
+    font-weight: bold;
+    width: 160px;
+    background-color: #ecf0f1;
+  }
+  .ok { color: #27ae60; font-weight: bold; }
+  .warn { color: #e74c3c; font-weight: bold; }
+  .chart-series, .chart-map {
+    margin: 16px 0 24px 0;
+    text-align: center;
+  }
+  .chart-series img {
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #bdc3c7;
+  }
+  .chart-map img {
+    max-width: 70%;
+    height: auto;
+    border: 1px solid #bdc3c7;
+  }
+  .chart-caption {
+    font-size: 12px;
+    color: #555;
+    margin: 4px 0;
+    font-style: italic;
+  }
+  .footer {
+    margin-top: 40px;
+    padding-top: 12px;
+    border-top: 1px solid #bdc3c7;
+    font-size: 12px;
+    color: #999;
+    text-align: center;
+  }
+  ul { padding-left: 20px; }
+  li { margin: 4px 0; }
+  @media print {
+    body { margin: 0; padding: 20px; }
+    h2 { page-break-before: auto; }
+  }
+</style>
+</head>
+<body>
+
+<h1>闪烁指数监测报告</h1>
+<div class="subtitle">报告生成时间: 2026年06月20日 16:30</div>
+
+<h2>1. 概述</h2>
+<table>
+<tr><td class="label">结果总数</td><td>42 条</td></tr>
+<tr><td class="label">涉及站点</td><td>ALBH、BAMF、CHWK、HOLB、NANO、UCLU、YEL2</td></tr>
+<tr><td class="label">处理链级别</td><td>降级链</td></tr>
+<tr><td class="label">采样模式</td><td>30秒标准采样</td></tr>
+<tr><td class="label">区域风险结论</td><td>发现 18 个区域级扰动事件，最高风险等级 SEVERE；影响 6 个站点（ALBH、BAMF、CHWK、HOLB、NANO、UCLU），平均可信度 79%。</td></tr>
+<tr><td class="label">区域扰动时段</td><td>2024-03-24T00:00:00Z 至 2024-03-24T23:46:00Z</td></tr>
+
+</table>
+
+
+            <h3>区域事件摘要</h3>
+            <table>
+            <tr><th>等级</th><th>时间范围</th><th>影响站点</th><th>得分</th><th>可信度</th></tr>
+            <tr><td>SEVERE</td><td>2024-03-24T21:38:00Z 至 2024-03-24T22:38:00Z</td><td>ALBH、BAMF、CHWK、HOLB、NANO、UCLU</td><td>1.00</td><td>85%</td></tr>
+<tr><td>SEVERE</td><td>2024-03-24T11:40:30Z 至 2024-03-24T12:40:30Z</td><td>ALBH、BAMF、CHWK、HOLB、NANO、UCLU</td><td>1.00</td><td>85%</td></tr>
+<tr><td>SEVERE</td><td>2024-03-24T04:40:30Z 至 2024-03-24T05:40:30Z</td><td>ALBH、BAMF、CHWK、HOLB、NANO、UCLU</td><td>1.00</td><td>85%</td></tr>
+<tr><td>SEVERE</td><td>2024-03-24T00:00:00Z 至 2024-03-24T01:00:00Z</td><td>ALBH、BAMF、CHWK、HOLB、NANO、UCLU</td><td>1.00</td><td>85%</td></tr>
+<tr><td>HIGH</td><td>2024-03-24T22:46:00Z 至 2024-03-24T23:46:00Z</td><td>ALBH、BAMF、CHWK、HOLB、NANO、UCLU</td><td>0.90</td><td>85%</td></tr>
+<tr><td>HIGH</td><td>2024-03-24T20:37:30Z 至 2024-03-24T21:37:30Z</td><td>ALBH、BAMF、UCLU</td><td>0.75</td><td>70%</td></tr>
+<tr><td>HIGH</td><td>2024-03-24T19:04:00Z 至 2024-03-24T20:04:00Z</td><td>CHWK、UCLU</td><td>0.70</td><td>65%</td></tr>
+<tr><td>HIGH</td><td>2024-03-24T17:35:00Z 至 2024-03-24T18:35:00Z</td><td>BAMF、CHWK</td><td>0.70</td><td>65%</td></tr>
+
+            </table>
+            
+<h2>2. 指标统计</h2>
+<table>
+<tr><th>指标名称</th><th>结果数量</th><th>单位</th><th>告警阈值</th></tr>
+<tr><td>AATR (绝对电离层变化率)</td><td>7</td><td>TECU/min</td><td>0.2 TECU/min (Sanz et al. (2014))</td></tr>
+<tr><td>DIXSG (空间梯度扰动指数)</td><td>7</td><td>无量纲</td><td>0.5 无量纲 (Jakowski et al. (2012))</td></tr>
+<tr><td>IAATR (瞬时绝对电离层变化率)</td><td>7</td><td>TECU/min</td><td>0.2 TECU/min (Sanz et al. (2014))</td></tr>
+<tr><td>ROTI (电离层变化率总电子含量)</td><td>7</td><td>TECU/min</td><td>0.5 TECU/min (Pi et al. (1997))</td></tr>
+<tr><td>S4C</td><td>7</td><td>无量纲</td><td>0.25 无量纲 (Van Dierendonck et al. (1993); Zhang et al. (2026))</td></tr>
+<tr><td>σφf (振幅闪烁指数)</td><td>7</td><td>rad</td><td>0.5 rad (Zhao et al. (2022b) — 30s sigma_phi_f)</td></tr>
+
+</table>
+
+<h2>3. 各站详细数据</h2>
+<h3>测站: ALBH</h3>
+<table>
+<tr><th>指标</th><th>卫星系统</th><th>最小值</th><th>最大值</th><th>均值</th><th>P95</th><th>阈值</th><th>事件数</th><th>评估</th></tr>
+<tr><td>σφf (振幅闪烁指数)</td><td>GPS</td><td>0.0100</td><td>9.9737</td><td>0.4002</td><td>1.3315</td><td>0.5 rad</td><td>-</td><td class="warn">部分超出</td></tr>
+<tr><td>S4C</td><td>GPS</td><td>0.0000</td><td>0.2801</td><td>0.0388</td><td>0.1016</td><td>0.25 无量纲</td><td>-</td><td class="warn">部分超出</td></tr>
+<tr><td>DIXSG (空间梯度扰动指数)</td><td>GPS</td><td>0.3082</td><td>2.2780</td><td>0.9414</td><td>1.4806</td><td>0.5 无量纲</td><td>-</td><td class="warn">超出阈值</td></tr>
+<tr><td>AATR (绝对电离层变化率)</td><td>GPS</td><td>0.1290</td><td>0.6146</td><td>0.2912</td><td>0.5416</td><td>0.2 TECU/min</td><td>-</td><td class="warn">超出阈值</td></tr>
+<tr><td>IAATR (瞬时绝对电离层变化率)</td><td>GPS</td><td>-3.7619</td><td>4.6283</td><td>-0.0151</td><td>0.4411</td><td>0.2 TECU/min</td><td>-</td><td class="warn">部分超出</td></tr>
+<tr><td>ROTI (电离层变化率总电子含量)</td><td>GPS</td><td>0.0030</td><td>4.9807</td><td>0.1167</td><td>0.3475</td><td>0.5 TECU/min</td><td>-</td><td class="warn">部分超出</td></tr>
+</table>
+<h3>测站: BAMF</h3>
+<table>
+<tr><th>指标</th><th>卫星系统</th><th>最小值</th><th>最大值</th><th>均值</th><th>P95</th><th>阈值</th><th>事件数</th><th>评估</th></tr>
+<tr><td>ROTI (电离层变化率总电子含量)</td><td>GPS</td><td>0.0005</td><td>4.8883</td><td>0.1123</td><td>0.2978</td><td>0.5 TECU/min</td><td>-</td><td class="warn">部分超出</td></tr>
+<tr><td>AATR (绝对电离层变化率)</td><td>GPS</td><td>0.1295</td><td>0.4358</td><td>0.2465</td><td>0.4171</td><td>0.2 TECU/min</td><td>-</td><td class="warn">超出阈值</td></tr>
+<tr><td>IAATR (瞬时绝对电离层变化率)</td><td>GPS</td><td>-3.0318</td><td>3.1798</td><td>-0.0226</td><td>0.3592</td><td>0.2 TECU/min</td><td>-</td><td class="warn">部分超出</td></tr>
+<tr><td>DIXSG (空间梯度扰动指数)</td><td>GPS</td><td>0.3082</td><td>2.2780</td><td>0.9414</td><td>1.4806</td><td>0.5 无量纲</td><td>-</td><td class="warn">超出阈值</td></tr>
+<tr><td>σφf (振幅闪烁指数)</td><td>GPS</td><td>0.0007</td><td>9.7689</td><td>0.3645</td><td>1.0616</td><td>0.5 rad</td><td>-</td><td class="warn">部分超出</td></tr>
+<tr><td>S4C</td><td>GPS</td><td>0.0000</td><td>0.6716</td><td>0.0716</td><td>0.1970</td><td>0.25 无量纲</td><td>-</td><td class="warn">部分超出</td></tr>
+</table>
+<h3>测站: CHWK</h3>
+<table>
+<tr><th>指标</th><th>卫星系统</th><th>最小值</th><th>最大值</th><th>均值</th><th>P95</th><th>阈值</th><th>事件数</th><th>评估</th></tr>
+<tr><td>σφf (振幅闪烁指数)</td><td>GPS</td><td>0.0075</td><td>9.9779</td><td>0.4676</td><td>1.4437</td><td>0.5 rad</td><td>-</td><td class="warn">部分超出</td></tr>
+<tr><td>S4C</td><td>GPS</td><td>0.0000</td><td>0.5211</td><td>0.0737</td><td>0.1988</td><td>0.25 无量纲</td><td>-</td><td class="warn">部分超出</td></tr>
+<tr><td>ROTI (电离层变化率总电子含量)</td><td>GPS</td><td>0.0033</td><td>4.8688</td><td>0.1414</td><td>0.3746</td><td>0.5 TECU/min</td><td>-</td><td class="warn">部分超出</td></tr>
+<tr><td>AATR (绝对电离层变化率)</td><td>GPS</td><td>0.1383</td><td>0.4681</td><td>0.2680</td><td>0.4236</td><td>0.2 TECU/min</td><td>-</td><td class="warn">超出阈值</td></tr>
+<tr><td>IAATR (瞬时绝对电离层变化率)</td><td>GPS</td><td>-2.3464</td><td>4.6850</td><td>-0.0253</td><td>0.3702</td><td>0.2 TECU/min</td><td>-</td><td class="warn">部分超出</td></tr>
+<tr><td>DIXSG (空间梯度扰动指数)</td><td>GPS</td><td>0.3082</td><td>2.2780</td><td>0.9414</td><td>1.4806</td><td>0.5 无量纲</td><td>-</td><td class="warn">超出阈值</td></tr>
+</table>
+<h3>测站: HOLB</h3>
+<table>
+<tr><th>指标</th><th>卫星系统</th><th>最小值</th><th>最大值</th><th>均值</th><th>P95</th><th>阈值</th><th>事件数</th><th>评估</th></tr>
+<tr><td>ROTI (电离层变化率总电子含量)</td><td>GPS</td><td>0.0019</td><td>4.9897</td><td>0.1901</td><td>0.6514</td><td>0.5 TECU/min</td><td>-</td><td class="warn">部分超出</td></tr>
+<tr><td>AATR (绝对电离层变化率)</td><td>GPS</td><td>0.1537</td><td>0.5962</td><td>0.3123</td><td>0.5366</td><td>0.2 TECU/min</td><td>-</td><td class="warn">超出阈值</td></tr>
+<tr><td>IAATR (瞬时绝对电离层变化率)</td><td>GPS</td><td>-4.5284</td><td>4.4398</td><td>-0.0130</td><td>0.4482</td><td>0.2 TECU/min</td><td>-</td><td class="warn">部分超出</td></tr>
+<tr><td>DIXSG (空间梯度扰动指数)</td><td>GPS</td><td>0.3082</td><td>2.2780</td><td>0.9414</td><td>1.4806</td><td>0.5 无量纲</td><td>-</td><td class="warn">超出阈值</td></tr>
+<tr><td>σφf (振幅闪烁指数)</td><td>GPS</td><td>0.0066</td><td>9.9529</td><td>0.6565</td><td>2.5657</td><td>0.5 rad</td><td>-</td><td class="warn">超出阈值</td></tr>
+<tr><td>S4C</td><td>GPS</td><td>0.0000</td><td>0.7664</td><td>0.0364</td><td>0.0986</td><td>0.25 无量纲</td><td>-</td><td class="warn">部分超出</td></tr>
+</table>
+<h3>测站: NANO</h3>
+<table>
+<tr><th>指标</th><th>卫星系统</th><th>最小值</th><th>最大值</th><th>均值</th><th>P95</th><th>阈值</th><th>事件数</th><th>评估</th></tr>
+<tr><td>σφf (振幅闪烁指数)</td><td>GPS</td><td>0.0014</td><td>9.9895</td><td>0.5939</td><td>2.2311</td><td>0.5 rad</td><td>-</td><td class="warn">超出阈值</td></tr>
+<tr><td>S4C</td><td>GPS</td><td>0.0000</td><td>0.9385</td><td>0.0395</td><td>0.0998</td><td>0.25 无量纲</td><td>-</td><td class="warn">部分超出</td></tr>
+<tr><td>ROTI (电离层变化率总电子含量)</td><td>GPS</td><td>0.0002</td><td>4.5407</td><td>0.1700</td><td>0.6107</td><td>0.5 TECU/min</td><td>-</td><td class="warn">部分超出</td></tr>
+<tr><td>AATR (绝对电离层变化率)</td><td>GPS</td><td>0.1342</td><td>0.6239</td><td>0.3019</td><td>0.5422</td><td>0.2 TECU/min</td><td>-</td><td class="warn">超出阈值</td></tr>
+<tr><td>IAATR (瞬时绝对电离层变化率)</td><td>GPS</td><td>-4.4001</td><td>4.0429</td><td>-0.0266</td><td>0.4363</td><td>0.2 TECU/min</td><td>-</td><td class="warn">部分超出</td></tr>
+<tr><td>DIXSG (空间梯度扰动指数)</td><td>GPS</td><td>0.3082</td><td>2.2780</td><td>0.9414</td><td>1.4806</td><td>0.5 无量纲</td><td>-</td><td class="warn">超出阈值</td></tr>
+</table>
+<h3>测站: UCLU</h3>
+<table>
+<tr><th>指标</th><th>卫星系统</th><th>最小值</th><th>最大值</th><th>均值</th><th>P95</th><th>阈值</th><th>事件数</th><th>评估</th></tr>
+<tr><td>σφf (振幅闪烁指数)</td><td>GPS</td><td>0.0033</td><td>9.9787</td><td>0.3444</td><td>1.0941</td><td>0.5 rad</td><td>-</td><td class="warn">部分超出</td></tr>
+<tr><td>S4C</td><td>GPS</td><td>0.0000</td><td>0.2175</td><td>0.0405</td><td>0.1007</td><td>0.25 无量纲</td><td>-</td><td class="ok">正常</td></tr>
+<tr><td>ROTI (电离层变化率总电子含量)</td><td>GPS</td><td>0.0011</td><td>4.9966</td><td>0.0969</td><td>0.2740</td><td>0.5 TECU/min</td><td>-</td><td class="warn">部分超出</td></tr>
+<tr><td>AATR (绝对电离层变化率)</td><td>GPS</td><td>0.1237</td><td>0.5673</td><td>0.2683</td><td>0.5404</td><td>0.2 TECU/min</td><td>-</td><td class="warn">超出阈值</td></tr>
+<tr><td>IAATR (瞬时绝对电离层变化率)</td><td>GPS</td><td>-3.0208</td><td>2.8764</td><td>-0.0128</td><td>0.4132</td><td>0.2 TECU/min</td><td>-</td><td class="warn">部分超出</td></tr>
+<tr><td>DIXSG (空间梯度扰动指数)</td><td>GPS</td><td>0.3082</td><td>2.2780</td><td>0.9414</td><td>1.4806</td><td>0.5 无量纲</td><td>-</td><td class="warn">超出阈值</td></tr>
+</table>
+<h3>测站: YEL2</h3>
+<table>
+<tr><th>指标</th><th>卫星系统</th><th>最小值</th><th>最大值</th><th>均值</th><th>P95</th><th>阈值</th><th>事件数</th><th>评估</th></tr>
+<tr><td>σφf (振幅闪烁指数)</td><td>GPS</td><td>0.0099</td><td>9.9945</td><td>2.5658</td><td>7.1060</td><td>0.5 rad</td><td>-</td><td class="warn">超出阈值</td></tr>
+<tr><td>S4C</td><td>GPS</td><td>0.0000</td><td>0.8116</td><td>0.0411</td><td>0.1052</td><td>0.25 无量纲</td><td>-</td><td class="warn">部分超出</td></tr>
+<tr><td>ROTI (电离层变化率总电子含量)</td><td>GPS</td><td>0.0007</td><td>4.9949</td><td>0.7927</td><td>2.3859</td><td>0.5 TECU/min</td><td>-</td><td class="warn">超出阈值</td></tr>
+<tr><td>AATR (绝对电离层变化率)</td><td>GPS</td><td>0.2558</td><td>1.0156</td><td>0.5413</td><td>0.8778</td><td>0.2 TECU/min</td><td>-</td><td class="warn">超出阈值</td></tr>
+<tr><td>IAATR (瞬时绝对电离层变化率)</td><td>GPS</td><td>-4.3247</td><td>4.9575</td><td>-0.0340</td><td>0.7603</td><td>0.2 TECU/min</td><td>-</td><td class="warn">部分超出</td></tr>
+<tr><td>DIXSG (空间梯度扰动指数)</td><td>GPS</td><td>0.3082</td><td>2.2780</td><td>0.9414</td><td>1.4806</td><td>0.5 无量纲</td><td>-</td><td class="warn">超出阈值</td></tr>
+</table>
+
+
+            <h2>4. 电离层闪烁事件分析</h2>
+            <p>未发现电离层闪烁事件</p>
+            
+
+            <h2>5. 参数配置</h2>
+            <table><tr><td class="label">处理链级别</td><td>DEGRADED</td></tr>
+<tr><td class="label">采样模式</td><td>STANDARD_30S</td></tr>
+<tr><td class="label">阈值来源</td><td>LITERATURE_REFERENCE</td></tr>
+<tr><td class="label">坐标来源</td><td>RINEX_APPROX</td></tr>
+</table>
+            
+
+<div class="footer">
+  本报告由电离层闪烁指数监测系统(ISD)自动生成<br>
+  数据仅供参考，最终解释权归用户所有
+</div>
+
+</body>
+</html>

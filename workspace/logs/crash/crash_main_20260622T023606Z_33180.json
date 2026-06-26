@@ -1,0 +1,11 @@
+{
+  "timestampUtc": "2026-06-22T02:36:06.209576+00:00",
+  "source": "main",
+  "pythonVersion": "3.11.15 | packaged by conda-forge | (main, Mar  5 2026, 16:36:00) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.22631-SP0",
+  "pid": 33180,
+  "exceptionType": "AttributeError",
+  "message": "'ProjectWorkspacePage' object has no attribute 'project_name'",
+  "traceback": "Traceback (most recent call last):\n  File \"E:\\2026_mapping_competition\\0513\\0614\\ISD\\src\\isd\\ui\\project_shell\\project_workspace_page.py\", line 3719, in _open_copilot_qa_dialog\n    ui_context = self._build_copilot_ui_context()\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\2026_mapping_competition\\0513\\0614\\ISD\\src\\isd\\ui\\project_shell\\project_workspace_page.py\", line 3755, in _build_copilot_ui_context\n    \"name\": self.project_name,\n            ^^^^^^^^^^^^^^^^^\nAttributeError: 'ProjectWorkspacePage' object has no attribute 'project_name'\n",
+  "context": {}
+}

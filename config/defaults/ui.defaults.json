@@ -1,0 +1,8 @@
+﻿{
+  "workspacePath": "workspace",
+  "theme": "light",
+  "language": "zh-CN",
+  "enableNonGpsSigmaPhiF": false,
+  "enableNavDegradedMode": false,
+  "rinexApproxSigmaPhiFPolicy": "WARNING"
+}

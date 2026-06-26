@@ -1,0 +1,506 @@
+{
+  "task": {
+    "id": "task_1782031069805_o4givi",
+    "project_id": "proj_1782030027206_c3dmer",
+    "name": "0621 · 标准扰动分析",
+    "status": "COMPLETED",
+    "task_type": "SINGLE",
+    "chain_level": "FORMAL",
+    "sampling_mode": "STANDARD_30S",
+    "config": {
+      "project_id": "proj_1782030027206_c3dmer",
+      "station_ids": [
+        "BJFS",
+        "CHAN",
+        "DAEJ",
+        "HKSL",
+        "HKWS",
+        "SHAO",
+        "SUWN",
+        "URUM",
+        "WUHN"
+      ],
+      "date_range": {
+        "start": "2025-01-01",
+        "end": "2025-01-01"
+      },
+      "systems": [
+        "GPS"
+      ],
+      "metrics": [
+        "ROTI",
+        "AATR",
+        "IAATR",
+        "S4C",
+        "DIXSG"
+      ],
+      "chain_level": "FORMAL",
+      "sampling_mode": "STANDARD_30S",
+      "output_path": "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\reports",
+      "parallelism": 1,
+      "enable_intermediate_save": true,
+      "enable_intermediate_preview": true,
+      "enable_nav_fallback": false,
+      "enable_experimental_sigma_phi_f": false,
+      "parameter_source": "quick_monitoring_v1",
+      "threshold_source": "default",
+      "source_template_id": null,
+      "provider_metadata": {
+        "stationProviders": {
+          "BJFS": {
+            "coordinateSource": "RINEX_APPROX",
+            "coordinateAvailable": true,
+            "coordinateFormalReady": false,
+            "coordinateProvider": "BasicPreciseCoordinateProvider",
+            "coordinateDetail": "rinex approximate coordinates",
+            "antennaSource": "ATX_FILE",
+            "antennaAvailable": true,
+            "antennaFormalReady": true,
+            "antennaProvider": "BasicAntennaCorrectionProvider",
+            "antennaDetail": "global atx file available",
+            "obsPathsByDate": {
+              "2025-01-01": "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\bjfs0010.25o"
+            },
+            "obsPath": "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\bjfs0010.25o"
+          },
+          "CHAN": {
+            "coordinateSource": "RINEX_APPROX",
+            "coordinateAvailable": true,
+            "coordinateFormalReady": false,
+            "coordinateProvider": "BasicPreciseCoordinateProvider",
+            "coordinateDetail": "rinex approximate coordinates",
+            "antennaSource": "ATX_FILE",
+            "antennaAvailable": true,
+            "antennaFormalReady": true,
+            "antennaProvider": "BasicAntennaCorrectionProvider",
+            "antennaDetail": "global atx file available",
+            "obsPathsByDate": {
+              "2025-01-01": "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\chan0010.25o"
+            },
+            "obsPath": "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\chan0010.25o"
+          },
+          "DAEJ": {
+            "coordinateSource": "RINEX_APPROX",
+            "coordinateAvailable": true,
+            "coordinateFormalReady": false,
+            "coordinateProvider": "BasicPreciseCoordinateProvider",
+            "coordinateDetail": "rinex approximate coordinates",
+            "antennaSource": "ATX_FILE",
+            "antennaAvailable": true,
+            "antennaFormalReady": true,
+            "antennaProvider": "BasicAntennaCorrectionProvider",
+            "antennaDetail": "global atx file available",
+            "obsPathsByDate": {
+              "2025-01-01": "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\daej0010.25o"
+            },
+            "obsPath": "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\daej0010.25o"
+          },
+          "HKSL": {
+            "coordinateSource": "RINEX_APPROX",
+            "coordinateAvailable": true,
+            "coordinateFormalReady": false,
+            "coordinateProvider": "BasicPreciseCoordinateProvider",
+            "coordinateDetail": "rinex approximate coordinates",
+            "antennaSource": "ATX_FILE",
+            "antennaAvailable": true,
+            "antennaFormalReady": true,
+            "antennaProvider": "BasicAntennaCorrectionProvider",
+            "antennaDetail": "global atx file available",
+            "obsPathsByDate": {
+              "2025-01-01": "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\hksl0010.25o"
+            },
+            "obsPath": "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\hksl0010.25o"
+          },
+          "HKWS": {
+            "coordinateSource": "RINEX_APPROX",
+            "coordinateAvailable": true,
+            "coordinateFormalReady": false,
+            "coordinateProvider": "BasicPreciseCoordinateProvider",
+            "coordinateDetail": "rinex approximate coordinates",
+            "antennaSource": "ATX_FILE",
+            "antennaAvailable": true,
+            "antennaFormalReady": true,
+            "antennaProvider": "BasicAntennaCorrectionProvider",
+            "antennaDetail": "global atx file available",
+            "obsPathsByDate": {
+              "2025-01-01": "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\hkws0010.25o"
+            },
+            "obsPath": "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\hkws0010.25o"
+          },
+          "SHAO": {
+            "coordinateSource": "RINEX_APPROX",
+            "coordinateAvailable": true,
+            "coordinateFormalReady": false,
+            "coordinateProvider": "BasicPreciseCoordinateProvider",
+            "coordinateDetail": "rinex approximate coordinates",
+            "antennaSource": "ATX_FILE",
+            "antennaAvailable": true,
+            "antennaFormalReady": true,
+            "antennaProvider": "BasicAntennaCorrectionProvider",
+            "antennaDetail": "global atx file available",
+            "obsPathsByDate": {
+              "2025-01-01": "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\shao0010.25o"
+            },
+            "obsPath": "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\shao0010.25o"
+          },
+          "SUWN": {
+            "coordinateSource": "RINEX_APPROX",
+            "coordinateAvailable": true,
+            "coordinateFormalReady": false,
+            "coordinateProvider": "BasicPreciseCoordinateProvider",
+            "coordinateDetail": "rinex approximate coordinates",
+            "antennaSource": "ATX_FILE",
+            "antennaAvailable": true,
+            "antennaFormalReady": true,
+            "antennaProvider": "BasicAntennaCorrectionProvider",
+            "antennaDetail": "global atx file available",
+            "obsPathsByDate": {
+              "2025-01-01": "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\suwn0010.25o"
+            },
+            "obsPath": "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\suwn0010.25o"
+          },
+          "URUM": {
+            "coordinateSource": "RINEX_APPROX",
+            "coordinateAvailable": true,
+            "coordinateFormalReady": false,
+            "coordinateProvider": "BasicPreciseCoordinateProvider",
+            "coordinateDetail": "rinex approximate coordinates",
+            "antennaSource": "ATX_FILE",
+            "antennaAvailable": true,
+            "antennaFormalReady": true,
+            "antennaProvider": "BasicAntennaCorrectionProvider",
+            "antennaDetail": "global atx file available",
+            "obsPathsByDate": {
+              "2025-01-01": "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\URUM00CHN_R_20250010000_01D_30S_MO.rnx"
+            },
+            "obsPath": "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\URUM00CHN_R_20250010000_01D_30S_MO.rnx"
+          },
+          "WUHN": {
+            "coordinateSource": "RINEX_APPROX",
+            "coordinateAvailable": true,
+            "coordinateFormalReady": false,
+            "coordinateProvider": "BasicPreciseCoordinateProvider",
+            "coordinateDetail": "rinex approximate coordinates",
+            "antennaSource": "ATX_FILE",
+            "antennaAvailable": true,
+            "antennaFormalReady": true,
+            "antennaProvider": "BasicAntennaCorrectionProvider",
+            "antennaDetail": "global atx file available",
+            "obsPathsByDate": {
+              "2025-01-01": "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\WUHN00CHN_R_20250010000_01D_30S_MO.rnx"
+            },
+            "obsPath": "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\WUHN00CHN_R_20250010000_01D_30S_MO.rnx"
+          }
+        },
+        "dateProviders": {
+          "2025-01-01": {
+            "orbitClockSource": "SP3_CLK",
+            "orbitClockAvailable": true,
+            "orbitClockFormalReady": true,
+            "orbitClockProvider": "BasicOrbitClockCorrectionProvider",
+            "orbitClockDetail": "both SP3 and CLK available",
+            "sp3Paths": [
+              "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\sp3\\IGS0OPSFIN_20250010000_01D_15M_ORB.SP3.gz"
+            ],
+            "clkPaths": [
+              "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\clk\\IGS0OPSFIN_20250010000_01D_05M_CLK.CLK.gz"
+            ],
+            "navPaths": [
+              "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\nav\\BRDC00IGS_R_20250010000_01D_MN.rnx",
+              "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\nav\\BRDC00IGS_R_20250010000_01D_MN.rnx.gz"
+            ],
+            "atxPath": "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\atx\\igs20.atx"
+          }
+        },
+        "filePaths": [
+          "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\nav\\BRDC00IGS_R_20250010000_01D_MN.rnx",
+          "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\nav\\BRDC00IGS_R_20250010000_01D_MN.rnx.gz",
+          "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\clk\\IGS0OPSFIN_20250010000_01D_05M_CLK.CLK",
+          "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\clk\\IGS0OPSFIN_20250010000_01D_05M_CLK.CLK.gz",
+          "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\sp3\\IGS0OPSFIN_20250010000_01D_15M_ORB.SP3",
+          "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\sp3\\IGS0OPSFIN_20250010000_01D_15M_ORB.SP3.gz",
+          "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\URUM00CHN_R_20250010000_01D_30S_MO.crx",
+          "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\URUM00CHN_R_20250010000_01D_30S_MO.crx.gz",
+          "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\URUM00CHN_R_20250010000_01D_30S_MO.rnx",
+          "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\WUHN00CHN_R_20250010000_01D_30S_MO.crx",
+          "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\WUHN00CHN_R_20250010000_01D_30S_MO.crx.gz",
+          "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\WUHN00CHN_R_20250010000_01D_30S_MO.rnx",
+          "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\bjfs0010.25d",
+          "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\bjfs0010.25d.gz",
+          "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\bjfs0010.25o",
+          "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\chan0010.25d",
+          "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\chan0010.25d.gz",
+          "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\chan0010.25o",
+          "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\daej0010.25d",
+          "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\daej0010.25d.gz",
+          "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\daej0010.25o",
+          "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\hksl0010.25d",
+          "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\hksl0010.25d.gz",
+          "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\hksl0010.25o",
+          "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\hkws0010.25d",
+          "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\hkws0010.25d.gz",
+          "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\hkws0010.25o",
+          "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\atx\\igs20.atx",
+          "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\shao0010.25d",
+          "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\shao0010.25d.gz",
+          "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\shao0010.25o",
+          "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\suwn0010.25d",
+          "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\suwn0010.25d.gz",
+          "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\suwn0010.25o"
+        ],
+        "allCoordinateAvailable": true,
+        "allCoordinateFormalReady": false,
+        "allOrbitAvailable": true,
+        "allOrbitFormalReady": true,
+        "allAntennaAvailable": true,
+        "allAntennaFormalReady": true,
+        "approxStations": [
+          "BJFS",
+          "CHAN",
+          "DAEJ",
+          "HKSL",
+          "HKWS",
+          "SHAO",
+          "SUWN",
+          "URUM",
+          "WUHN"
+        ],
+        "providerChainHint": "DEGRADED",
+        "providerSummaryText": "coordProvider=BasicPreciseCoordinateProvider,orbitClockProvider=BasicOrbitClockCorrectionProvider,antennaProvider=BasicAntennaCorrectionProvider,chainHint=DEGRADED"
+      },
+      "receiver_threshold_preset": null,
+      "threshold_config": [],
+      "algorithm_config": {
+        "cutoff_elevation_deg": 30.0,
+        "min_arc_epochs": 10,
+        "roti_window_min": 5,
+        "sigma_phi_f_window_min": 5,
+        "butterworth_order": 6,
+        "butterworth_low_hz": 0.001,
+        "butterworth_high_hz": 0.015,
+        "force_polynomial_detrend": true,
+        "polynomial_detrend_override": false,
+        "ppp_fallback_strategy": "ALLOW_WARNING",
+        "mapping_function": "SLM",
+        "cycle_slip": {
+          "hmw_sigma_factor": 5.0,
+          "window_size": 30,
+          "auto_repair": true
+        },
+        "dixsg": {
+          "sensitivity_levels": 8,
+          "sensitivity_first": 50.0,
+          "sensitivity_step": 50.0,
+          "sensitivity_min": 0.1,
+          "sensitivity_max": 1.0,
+          "max_distance_km": 1000.0,
+          "min_distance_km": 10.0,
+          "grid_size_deg": 1.0,
+          "lon_range": [
+            67.71376430348809,
+            147.26139112734154
+          ],
+          "lat_range": [
+            11.654032298282354,
+            54.52592235988452
+          ]
+        },
+        "sigma_phi_f": {
+          "frequency_pairs": {}
+        },
+        "s4c": {
+          "n_trend": 60,
+          "l_stat": 60
+        },
+        "regional_roti": {
+          "lat_min": -90.0,
+          "lat_max": 90.0,
+          "lon_min": -180.0,
+          "lon_max": 180.0,
+          "lat_resolution": 1.0,
+          "lon_resolution": 1.0,
+          "time_resolution_hours": 1
+        }
+      }
+    },
+    "created_at": "2026-06-21T08:37:49Z",
+    "started_at": "2026-06-21T08:37:49Z",
+    "finished_at": "2026-06-21T08:38:46Z",
+    "created_from_template_id": null,
+    "summary": null,
+    "latest_error": null,
+    "snapshot_path": "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\tasks\\task_1782031069805_o4givi\\snapshot.json"
+  },
+  "subTasks": [
+    {
+      "id": "sub_1782031069805_ah1hju",
+      "task_id": "task_1782031069805_o4givi",
+      "station_id": "BJFS",
+      "date": "2025-01-01",
+      "system": "GPS",
+      "metric_keys": [
+        "ROTI",
+        "AATR",
+        "IAATR",
+        "S4C",
+        "DIXSG"
+      ],
+      "status": "COMPLETED",
+      "current_step_key": "dixsg_compute",
+      "duration_ms": null,
+      "error_message": null
+    },
+    {
+      "id": "sub_1782031069805_33zx9h",
+      "task_id": "task_1782031069805_o4givi",
+      "station_id": "CHAN",
+      "date": "2025-01-01",
+      "system": "GPS",
+      "metric_keys": [
+        "ROTI",
+        "AATR",
+        "IAATR",
+        "S4C",
+        "DIXSG"
+      ],
+      "status": "COMPLETED",
+      "current_step_key": "dixsg_compute",
+      "duration_ms": null,
+      "error_message": null
+    },
+    {
+      "id": "sub_1782031069805_zbcx3o",
+      "task_id": "task_1782031069805_o4givi",
+      "station_id": "DAEJ",
+      "date": "2025-01-01",
+      "system": "GPS",
+      "metric_keys": [
+        "ROTI",
+        "AATR",
+        "IAATR",
+        "S4C",
+        "DIXSG"
+      ],
+      "status": "COMPLETED",
+      "current_step_key": "dixsg_compute",
+      "duration_ms": null,
+      "error_message": null
+    },
+    {
+      "id": "sub_1782031069805_u7e94l",
+      "task_id": "task_1782031069805_o4givi",
+      "station_id": "HKSL",
+      "date": "2025-01-01",
+      "system": "GPS",
+      "metric_keys": [
+        "ROTI",
+        "AATR",
+        "IAATR",
+        "S4C",
+        "DIXSG"
+      ],
+      "status": "COMPLETED",
+      "current_step_key": "dixsg_compute",
+      "duration_ms": null,
+      "error_message": null
+    },
+    {
+      "id": "sub_1782031069805_usxn7b",
+      "task_id": "task_1782031069805_o4givi",
+      "station_id": "HKWS",
+      "date": "2025-01-01",
+      "system": "GPS",
+      "metric_keys": [
+        "ROTI",
+        "AATR",
+        "IAATR",
+        "S4C",
+        "DIXSG"
+      ],
+      "status": "COMPLETED",
+      "current_step_key": "dixsg_compute",
+      "duration_ms": null,
+      "error_message": null
+    },
+    {
+      "id": "sub_1782031069805_6myw6g",
+      "task_id": "task_1782031069805_o4givi",
+      "station_id": "SHAO",
+      "date": "2025-01-01",
+      "system": "GPS",
+      "metric_keys": [
+        "ROTI",
+        "AATR",
+        "IAATR",
+        "S4C",
+        "DIXSG"
+      ],
+      "status": "COMPLETED",
+      "current_step_key": "dixsg_compute",
+      "duration_ms": null,
+      "error_message": null
+    },
+    {
+      "id": "sub_1782031069805_v7zvwv",
+      "task_id": "task_1782031069805_o4givi",
+      "station_id": "SUWN",
+      "date": "2025-01-01",
+      "system": "GPS",
+      "metric_keys": [
+        "ROTI",
+        "AATR",
+        "IAATR",
+        "S4C",
+        "DIXSG"
+      ],
+      "status": "COMPLETED",
+      "current_step_key": "dixsg_compute",
+      "duration_ms": null,
+      "error_message": null
+    },
+    {
+      "id": "sub_1782031069805_pdw2wp",
+      "task_id": "task_1782031069805_o4givi",
+      "station_id": "URUM",
+      "date": "2025-01-01",
+      "system": "GPS",
+      "metric_keys": [
+        "ROTI",
+        "AATR",
+        "IAATR",
+        "S4C",
+        "DIXSG"
+      ],
+      "status": "COMPLETED",
+      "current_step_key": "dixsg_compute",
+      "duration_ms": null,
+      "error_message": null
+    },
+    {
+      "id": "sub_1782031069805_71v5ka",
+      "task_id": "task_1782031069805_o4givi",
+      "station_id": "WUHN",
+      "date": "2025-01-01",
+      "system": "GPS",
+      "metric_keys": [
+        "ROTI",
+        "AATR",
+        "IAATR",
+        "S4C",
+        "DIXSG"
+      ],
+      "status": "COMPLETED",
+      "current_step_key": "dixsg_compute",
+      "duration_ms": null,
+      "error_message": null
+    }
+  ],
+  "runtime": {
+    "stage": "finished",
+    "progress": 1.0,
+    "done": 45,
+    "total": 45,
+    "updatedAt": "2026-06-21T08:38:46Z",
+    "logFilePath": "E:\\2026_mapping_competition\\0513\\0614\\ISD\\workspace\\projects\\proj_1782030027206_c3dmer\\tasks\\task_1782031069805_o4givi\\logs\\runtime.log.jsonl"
+  }
+}

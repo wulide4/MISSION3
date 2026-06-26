@@ -1,0 +1,453 @@
+﻿"""Internationalization (i18n) module for bilingual Chinese/English support."""
+from __future__ import annotations
+
+from PySide6.QtCore import QObject, Signal
+
+
+class LanguageManager(QObject):
+    """Singleton language manager. All UI strings are stored here.
+    Call switch() to toggle between zh_CN and en_US; all connected
+    widgets receive the language_changed signal and should re-translate."""
+
+    _instance: LanguageManager | None = None
+
+    language_changed = Signal()
+
+    def __init__(self) -> None:
+        super().__init__()
+        self.lang: str = "zh_CN"
+
+    @classmethod
+    def instance(cls) -> LanguageManager:
+        if cls._instance is None:
+            cls._instance = cls()
+        return cls._instance
+
+    def switch(self) -> None:
+        self.lang = "en_US" if self.lang == "zh_CN" else "zh_CN"
+        self.language_changed.emit()
+
+    def t(self, key: str) -> str:
+        """Return translated string for *key* in the current language."""
+        table = _TRANSLATIONS.get(key, {})
+        return table.get(self.lang, table.get("zh_CN", key))
+
+
+# ── Translation tables ──────────────────────────────────────────────
+# Every key maps to {"zh_CN": ..., "en_US": ...}
+
+_TRANSLATIONS: dict[str, dict[str, str]] = {
+    # ── Main window & nav ──
+    "app.title": {"zh_CN": "北斗/GNSS 电离层闪烁监测软件平台", "en_US": "BeiDou/GNSS Ionospheric Scintillation Monitoring Platform"},
+    "nav.home": {"zh_CN": "首页", "en_US": "Home"},
+    "nav.situation": {"zh_CN": "运行态势", "en_US": "Situation Center"},
+    "nav.workspace": {"zh_CN": "项目工作台", "en_US": "Project Workspace"},
+    "nav.events": {"zh_CN": "事件研判", "en_US": "Event Investigation"},
+    "nav.task": {"zh_CN": "项目运行", "en_US": "Project Run"},
+    "nav.upload": {"zh_CN": "数据上传与处理", "en_US": "Data Upload & Processing"},
+    "nav.preprocess": {"zh_CN": "数据预处理", "en_US": "Data Preprocessing"},
+    "nav.visual": {"zh_CN": "结果可视化", "en_US": "Visualization"},
+    "nav.analysis": {"zh_CN": "分析统计", "en_US": "Analysis & Statistics"},
+    "nav.report": {"zh_CN": "报告中心", "en_US": "Report Center"},
+    "nav.settings": {"zh_CN": "系统设置", "en_US": "Settings"},
+    "lang.toggle": {"zh_CN": "EN", "en_US": "中文"},
+
+    # ── Home page ──
+    "home.welcome": {"zh_CN": "欢迎使用", "en_US": "Welcome"},
+    "home.subtitle": {"zh_CN": "北斗/GNSS 电离层闪烁监测平台", "en_US": "BeiDou/GNSS Ionospheric Scintillation Monitoring Platform"},
+    "home.card.upload.title": {"zh_CN": "数据上传", "en_US": "Data Upload"},
+    "home.card.upload.desc": {"zh_CN": "上传OBS/SP3/ATX等数据文件", "en_US": "Upload OBS/SP3/ATX data files"},
+    "home.card.visual.title": {"zh_CN": "结果可视化", "en_US": "Visualization"},
+    "home.card.visual.desc": {"zh_CN": "查看闪烁指数计算结果", "en_US": "View scintillation index results"},
+    "home.card.analysis.title": {"zh_CN": "分析统计", "en_US": "Analysis"},
+    "home.card.analysis.desc": {"zh_CN": "统计分析闪烁事件", "en_US": "Statistical analysis of scintillation events"},
+    "home.card.settings.title": {"zh_CN": "系统设置", "en_US": "Settings"},
+    "home.card.settings.desc": {"zh_CN": "配置算法参数和阈值", "en_US": "Configure algorithm parameters & thresholds"},
+    "home.stat.projects": {"zh_CN": "项目", "en_US": "Projects"},
+    "home.stat.running": {"zh_CN": "运行中", "en_US": "Running"},
+    "home.stat.completed": {"zh_CN": "已完成", "en_US": "Completed"},
+    "home.stat.files": {"zh_CN": "数据文件", "en_US": "Data Files"},
+    "home.recent_tasks": {"zh_CN": "最近运行", "en_US": "Recent Runs"},
+    "home.alerts": {"zh_CN": "⚠ 监测告警", "en_US": "⚠ Monitoring Alerts"},
+    "home.no_data": {"zh_CN": "暂无数据", "en_US": "No data available"},
+    "home.no_tasks": {"zh_CN": "暂无运行记录，请先新建项目并启动分析", "en_US": "No runs yet. Create a project and start analysis first."},
+    "home.quickstart": {"zh_CN": "快速开始", "en_US": "Quick Start"},
+    "home.step1": {"zh_CN": "1. 进入「数据上传」页面，上传观测数据(OBS)、星历(SP3)、天线(ATX)文件", "en_US": "1. Go to \"Data Upload\" to upload OBS, SP3 and ATX files"},
+    "home.step2": {"zh_CN": "2. 选择要计算的闪烁指数指标（默认ROTI）", "en_US": "2. Select scintillation indices to compute (default: ROTI)"},
+    "home.step3": {"zh_CN": "3. 点击「开始处理」进行计算", "en_US": "3. Click \"Start Processing\" to compute"},
+    "home.step4": {"zh_CN": "4. 在「结果可视化」页面查看时序图和统计结果", "en_US": "4. View time-series plots and statistics in \"Visualization\""},
+
+    # ── Visualization page ──
+    "vis.title": {"zh_CN": "结果可视化", "en_US": "Visualization"},
+    "vis.select_task": {"zh_CN": "选择任务:", "en_US": "Select Task:"},
+    "vis.select_task_placeholder": {"zh_CN": "-- 选择任务 --", "en_US": "-- Select Task --"},
+    "vis.tab.series": {"zh_CN": "时序图", "en_US": "Time Series"},
+    "vis.tab.grid": {"zh_CN": "区域栅格", "en_US": "Regional Grid"},
+    "vis.tab.map": {"zh_CN": "区域地图", "en_US": "Regional Map"},
+    "vis.tab.detail": {"zh_CN": "详情", "en_US": "Details"},
+    "vis.btn.refresh": {"zh_CN": "刷新", "en_US": "Refresh"},
+    "vis.btn.export": {"zh_CN": "导出", "en_US": "Export"},
+    "vis.btn.clear": {"zh_CN": "清空结果", "en_US": "Clear Results"},
+    "vis.status.loading": {"zh_CN": "状态: 加载中...", "en_US": "Status: Loading..."},
+    "vis.status.loaded": {"zh_CN": "已加载 {0} 条结果", "en_US": "Loaded {0} results"},
+    "vis.status.select_task": {"zh_CN": "请选择任务", "en_US": "Please select a task"},
+    "vis.status.failed": {"zh_CN": "加载失败", "en_US": "Load failed"},
+    "vis.status.no_data": {"zh_CN": "栅格数据不可用 ({0}): {1}", "en_US": "Grid data unavailable ({0}): {1}"},
+    "vis.filter.station": {"zh_CN": "测站筛选:", "en_US": "Station:"},
+    "vis.filter.system": {"zh_CN": "卫星系统:", "en_US": "GNSS System:"},
+    "vis.filter.metric": {"zh_CN": "参数筛选:", "en_US": "Metric:"},
+    "vis.filter.all": {"zh_CN": "全部", "en_US": "All"},
+
+    # ── Detail card ──
+    "detail.metric": {"zh_CN": "指标", "en_US": "Metric"},
+    "detail.unit": {"zh_CN": "单位", "en_US": "Unit"},
+    "detail.station": {"zh_CN": "站点", "en_US": "Station"},
+    "detail.system": {"zh_CN": "系统", "en_US": "System"},
+    "detail.chain": {"zh_CN": "链级", "en_US": "Chain Level"},
+    "detail.sampling": {"zh_CN": "采样", "en_US": "Sampling"},
+    "detail.coord_src": {"zh_CN": "坐标源", "en_US": "Coord Source"},
+    "detail.threshold_src": {"zh_CN": "阈值源", "en_US": "Threshold Source"},
+    "detail.stats": {"zh_CN": "统计", "en_US": "Statistics"},
+    "detail.min": {"zh_CN": "最小值", "en_US": "Min"},
+    "detail.max": {"zh_CN": "最大值", "en_US": "Max"},
+    "detail.mean": {"zh_CN": "平均值", "en_US": "Mean"},
+    "detail.missing": {"zh_CN": "缺失率", "en_US": "Missing Ratio"},
+    "detail.threshold": {"zh_CN": "阈值", "en_US": "Threshold"},
+    "detail.risk": {"zh_CN": "风险", "en_US": "Risk"},
+
+    # ── Analysis page ──
+    "ana.title": {"zh_CN": "分析统计", "en_US": "Analysis & Statistics"},
+    "ana.col.metric": {"zh_CN": "指标名称", "en_US": "Metric"},
+    "ana.col.count": {"zh_CN": "数量", "en_US": "Count"},
+    "ana.col.min": {"zh_CN": "最小值", "en_US": "Min"},
+    "ana.col.max": {"zh_CN": "最大值", "en_US": "Max"},
+    "ana.col.mean": {"zh_CN": "均值", "en_US": "Mean"},
+    "ana.col.threshold": {"zh_CN": "阈值", "en_US": "Threshold"},
+    "ana.col.events": {"zh_CN": "事件总数", "en_US": "Total Events"},
+    "ana.col.station": {"zh_CN": "站点", "en_US": "Station"},
+    "ana.col.assessment": {"zh_CN": "评估", "en_US": "Assessment"},
+    "ana.assess.exceeded": {"zh_CN": "超出阈值", "en_US": "Exceeded"},
+    "ana.assess.partial": {"zh_CN": "部分超出", "en_US": "Partial"},
+    "ana.assess.normal": {"zh_CN": "正常", "en_US": "Normal"},
+    "ana.filter.metric": {"zh_CN": "指标筛选", "en_US": "Metric Filter"},
+    "ana.filter.station": {"zh_CN": "站点筛选", "en_US": "Station Filter"},
+    "ana.filter.all_metric": {"zh_CN": "全部指标", "en_US": "All Metrics"},
+    "ana.filter.all_station": {"zh_CN": "全部站点", "en_US": "All Stations"},
+    "ana.detail_title": {"zh_CN": "指标明细", "en_US": "Metric Details"},
+    "ana.summary": {"zh_CN": "共 {0} 条结果，筛选后 {1} 条，涉及 {2} 个指标、{3} 个站点", "en_US": "{0} total results, {1} filtered, {2} metrics, {3} stations"},
+
+    # ── Analysis metric names ──
+    "metric.ROTI": {"zh_CN": "ROTI (电离层变化率总电子含量)", "en_US": "ROTI (Rate of TEC Index)"},
+    "metric.AATR": {"zh_CN": "AATR (绝对电离层变化率)", "en_US": "AATR (Absolute TEC Rate)"},
+    "metric.IAATR": {"zh_CN": "IAATR (瞬时绝对电离层变化率)", "en_US": "IAATR (Instantaneous AATR)"},
+    "metric.DIXSG": {"zh_CN": "DIXSG (空间梯度扰动指数)", "en_US": "DIXSG (Disturbance Ionosphere Index)"},
+    "metric.SIGMA_PHI_F": {"zh_CN": "σφf (振幅闪烁指数)", "en_US": "σφf (Phase Scintillation Index)"},
+    "metric.S4C": {"zh_CN": "S4C (SNR幅度闪烁指数)", "en_US": "S4C (SNR Amplitude Scintillation Index)"},
+
+    # ── Upload / process page ──
+    "upload.title": {"zh_CN": "数据上传与处理", "en_US": "Data Upload & Processing"},
+    "upload.task_label": {"zh_CN": "任务:", "en_US": "Task:"},
+    "upload.load_existing": {"zh_CN": "加载已有文件", "en_US": "Load Existing Files"},
+    "upload.warn.select_task": {"zh_CN": "请先选择一个任务", "en_US": "Please select a task first"},
+    "upload.warn.no_files": {"zh_CN": "该任务还没有下载任何文件\n请先到「数据下载」页面下载数据", "en_US": "No files downloaded. Go to Data Download to download first."},
+    "dlg.info": {"zh_CN": "提示", "en_US": "Info"},
+    "upload.status.loaded": {"zh_CN": "已加载 {0} 个文件", "en_US": "Loaded {0} file(s)"},
+    "upload.auto_task_prefix": {"zh_CN": "auto_project", "en_US": "auto_task"},
+    "upload.auto_task_desc": {"zh_CN": "从上传页面自动创建", "en_US": "Auto-created from upload page"},
+    "upload.file_section": {"zh_CN": "文件上传", "en_US": "File Upload"},
+    "upload.obs_label": {"zh_CN": "* OBS观测数据:", "en_US": "* OBS Observation Data:"},
+    "upload.sp3_label": {"zh_CN": "SP3星历数据 (σφf需要):", "en_US": "SP3 Ephemeris (for σφf):"},
+    "upload.atx_label": {"zh_CN": "ATX天线数据 (σφf需要):", "en_US": "ATX Antenna Data (for σφf):"},
+    "upload.clk_label": {"zh_CN": "CLK钟差数据:", "en_US": "CLK Clock Data:"},
+    "upload.nav_label": {"zh_CN": "NAV导航数据:", "en_US": "NAV Navigation Data:"},
+    "upload.add_btn": {"zh_CN": "添加", "en_US": "Add"},
+    "upload.add_all_btn": {"zh_CN": "批量添加文件（自动识别类型）", "en_US": "Batch Add Files (Auto-detect Type)"},
+    "upload.add_all_tooltip": {"zh_CN": "一次性选择多个RINEX文件，系统将自动识别文件类型并分配到对应类别", "en_US": "Select multiple RINEX files at once. The system will auto-detect file types and assign them to the correct category"},
+    "upload.dlg.select_all_files": {"zh_CN": "选择所有GNSS数据文件", "en_US": "Select All GNSS Data Files"},
+    "upload.dlg.select_type": {"zh_CN": "选择添加方式", "en_US": "Select Import Method"},
+    "upload.dlg.select_type_msg": {"zh_CN": "点击Open选择文件，点击Yes选择文件夹(含子文件夹)", "en_US": "Click Open to select files, click Yes to select a directory"},
+    "upload.dlg.select_directory": {"zh_CN": "选择文件夹", "en_US": "Select Directory"},
+    "upload.metric_section": {"zh_CN": "闪烁指数计算", "en_US": "Scintillation Index Computation"},
+    "upload.metric_hint": {"zh_CN": "选择要计算的指标 (绿色 = 数据满足计算条件, 红色 = 数据不足)", "en_US": "Select indices (Green = data sufficient, Red = insufficient)"},
+    "upload.metric.roti.desc": {"zh_CN": "TEC变化率指数 (需OBS双频数据)", "en_US": "TEC Rate of Change Index (needs dual-freq OBS)"},
+    "upload.metric.aatr.desc": {"zh_CN": "沿弧TEC变化率 (需OBS双频数据)", "en_US": "Along-Arc TEC Rate (needs dual-freq OBS)"},
+    "upload.metric.iaatr.desc": {"zh_CN": "瞬时AATR (需OBS双频数据)", "en_US": "Instantaneous AATR (needs dual-freq OBS)"},
+    "upload.metric.dixsg.desc": {"zh_CN": "差分电离层梯度 (需≥2站点)", "en_US": "Differential Ionospheric Gradient (needs ≥2 stations)"},
+    "upload.metric.sigma.desc": {"zh_CN": "相位闪烁指数 (需OBS+ATX+SP3)", "en_US": "Phase Scintillation Index (needs OBS+ATX+SP3)"},
+    "upload.metric.s4c.desc": {"zh_CN": "SNR幅度闪烁指数 (需OBS双频SNR数据)", "en_US": "SNR Amplitude Scintillation Index (needs dual-freq SNR)"},
+    "upload.system_section": {"zh_CN": "处理卫星系统", "en_US": "GNSS Systems"},
+    "upload.status_section": {"zh_CN": "状态", "en_US": "Status"},
+    "upload.status.waiting": {"zh_CN": "请上传必要的文件", "en_US": "Please upload required files"},
+    "upload.status.waiting_obs": {"zh_CN": "请上传必要的文件 (至少需要OBS观测数据)", "en_US": "Please upload files (at least OBS data required)"},
+    "upload.status.ready": {"zh_CN": "文件已就绪 ({0})", "en_US": "Files ready ({0})"},
+    "upload.process_btn": {"zh_CN": "上传并开始处理", "en_US": "Upload & Process"},
+    "upload.stop_btn": {"zh_CN": "停止当前任务", "en_US": "Stop Current Task"},
+    "upload.clear_btn": {"zh_CN": "清空全部", "en_US": "Clear All"},
+
+    # ── Preprocessing (sky plot) ──
+    "preprocess.title": {"zh_CN": "数据预处理", "en_US": "Data Preprocessing"},
+    "preprocess.section": {"zh_CN": "预处理视图", "en_US": "Preprocessing View"},
+    "preprocess.sky_plot": {"zh_CN": "星空图", "en_US": "Sky Plot"},
+    "preprocess.elev_chart": {"zh_CN": "卫星仰角-时间图", "en_US": "Satellite Elevation vs Time"},
+    "preprocess.sat_count": {"zh_CN": "卫星数量图", "en_US": "Satellite Count"},
+    "preprocess.select_station": {"zh_CN": "选择测站:", "en_US": "Select Station:"},
+    "preprocess.select_system": {"zh_CN": "选择系统:", "en_US": "Select System:"},
+    "preprocess.load_data": {"zh_CN": "加载预处理数据", "en_US": "Load Preprocessing Data"},
+    "preprocess.no_data": {"zh_CN": "无预处理数据，请先上传并处理数据", "en_US": "No preprocessing data. Upload and process data first."},
+
+    # ── Settings page ──
+    "set.title": {"zh_CN": "系统设置", "en_US": "Settings"},
+    "set.basic": {"zh_CN": "基本参数", "en_US": "Basic Parameters"},
+    "set.algo": {"zh_CN": "算法参数", "en_US": "Algorithm Parameters"},
+    "set.dixsg": {"zh_CN": "DIXSG参数 (空间梯度扰动指数)", "en_US": "DIXSG Parameters (Spatial Gradient Index)"},
+    "set.cycle_slip": {"zh_CN": "周跳检测参数 (TurboEdit)", "en_US": "Cycle Slip Detection (TurboEdit)"},
+    "set.threshold": {"zh_CN": "阈值配置", "en_US": "Threshold Configuration"},
+    "set.enable_nav": {"zh_CN": "启用NAV降级模式", "en_US": "Enable NAV Degraded Mode"},
+    "set.enable_non_gps_sigma": {"zh_CN": "启用非GPS σϕf 实验模式", "en_US": "Enable Non-GPS σϕf Experimental Mode"},
+    "set.default_output": {"zh_CN": "默认输出路径", "en_US": "Default Output Path"},
+    "set.cutoff": {"zh_CN": "截止高度角(°)", "en_US": "Cutoff Elevation (°)"},
+    "set.roti_window": {"zh_CN": "ROTI窗口(min)", "en_US": "ROTI Window (min)"},
+    "set.sigma_window": {"zh_CN": "σφf窗口(min)", "en_US": "σφf Window (min)"},
+    "set.bw_order": {"zh_CN": "Butterworth阶数", "en_US": "Butterworth Order"},
+    "set.bw_low": {"zh_CN": "低频截止(Hz)", "en_US": "Low Cutoff (Hz)"},
+    "set.bw_high": {"zh_CN": "高频截止(Hz)", "en_US": "High Cutoff (Hz)"},
+    "set.dixsg.levels": {"zh_CN": "灵敏度等级数", "en_US": "Sensitivity Levels"},
+    "set.dixsg.first": {"zh_CN": "起始灵敏度", "en_US": "First Sensitivity"},
+    "set.dixsg.step": {"zh_CN": "灵敏度步长", "en_US": "Sensitivity Step"},
+    "set.dixsg.max_dist": {"zh_CN": "最大基线距离(km)", "en_US": "Max Baseline (km)"},
+    "set.dixsg.grid": {"zh_CN": "网格大小(°)", "en_US": "Grid Size (°)"},
+    "set.dixsg.lat": {"zh_CN": "纬度范围", "en_US": "Latitude Range"},
+    "set.dixsg.lon": {"zh_CN": "经度范围", "en_US": "Longitude Range"},
+    "set.cs.window": {"zh_CN": "检测窗口(历元)", "en_US": "Detection Window (epochs)"},
+    "set.cs.gf": {"zh_CN": "GF阈值因子", "en_US": "GF Threshold Factor"},
+    "set.cs.hmw": {"zh_CN": "HMW阈值因子 (×σ)", "en_US": "HMW Threshold Factor (×σ)"},
+    "set.cs.min_obs": {"zh_CN": "最小统计样本数", "en_US": "Min Observations for Stats"},
+    "set.cs.min_arc": {"zh_CN": "最短弧段(历元)", "en_US": "Min Arc Length (epochs)"},
+    "set.btn.load": {"zh_CN": "加载", "en_US": "Load"},
+    "set.btn.save": {"zh_CN": "保存", "en_US": "Save"},
+    "set.btn.reset": {"zh_CN": "重置", "en_US": "Reset"},
+
+    # ── Report page ──
+    "rpt.title": {"zh_CN": "报告中心", "en_US": "Report Center"},
+    "rpt.settings": {"zh_CN": "报告设置", "en_US": "Report Settings"},
+    "rpt.project_id": {"zh_CN": "任务", "en_US": "Task"},
+    "rpt.template": {"zh_CN": "模板", "en_US": "Template"},
+    "rpt.report_title": {"zh_CN": "标题", "en_US": "Title"},
+    "rpt.output_path": {"zh_CN": "输出路径", "en_US": "Output Path"},
+    "rpt.include_stats": {"zh_CN": "包含统计摘要", "en_US": "Include Statistics Summary"},
+    "rpt.include_params": {"zh_CN": "包含参数配置", "en_US": "Include Parameter Config"},
+    "rpt.open_after": {"zh_CN": "导出后打开报告", "en_US": "Open Report After Export"},
+    "rpt.btn.load": {"zh_CN": "加载结果", "en_US": "Load Results"},
+    "rpt.btn.browse": {"zh_CN": "选择路径", "en_US": "Browse"},
+    "rpt.btn.preview": {"zh_CN": "预览报告", "en_US": "Preview Report"},
+    "rpt.btn.export": {"zh_CN": "导出报告", "en_US": "Export Report"},
+    "rpt.btn.select_all": {"zh_CN": "全选", "en_US": "Select All"},
+    "rpt.btn.deselect_all": {"zh_CN": "清空选择", "en_US": "Deselect All"},
+    "rpt.btn.delete_project": {"zh_CN": "删除任务", "en_US": "Delete Task"},
+    "rpt.confirm.delete_project": {"zh_CN": "确定要删除该任务及其所有数据吗？此操作不可撤销。", "en_US": "Delete this task and all its data? This cannot be undone."},
+    "rpt.select_results": {"zh_CN": "选择结果（可多选）", "en_US": "Select Results (multi-select)"},
+    "rpt.default_title": {"zh_CN": "闪烁指数监测报告", "en_US": "Scintillation Monitoring Report"},
+
+    # ── Task management page ──
+    "task.title": {"zh_CN": "项目运行", "en_US": "Project Run"},
+    "task.btn.new": {"zh_CN": "+ 启动分析", "en_US": "+ Start Analysis"},
+    "task.btn.refresh": {"zh_CN": "刷新", "en_US": "Refresh"},
+    "task.no_tasks": {"zh_CN": "暂无运行记录", "en_US": "No runs"},
+    "task.summary": {"zh_CN": "运行记录 {0} 条 | 运行中 {1} | 已完成 {2}", "en_US": "{0} runs | Running: {1} | Completed: {2}"},
+    "task.dlg.new_title": {"zh_CN": "启动分析", "en_US": "Start Analysis"},
+    "task.dlg.new_prompt": {"zh_CN": "输入分析名称:", "en_US": "Enter analysis name:"},
+    "task.dlg.new_desc": {"zh_CN": "从项目运行页创建", "en_US": "Created from project run page"},
+    "task.dlg.create_success": {"zh_CN": "分析 '{0}' 已创建！\n\n请在「数据下载」或「项目与数据」中准备项目数据。", "en_US": "Analysis '{0}' created!\n\nPrepare project data in Data Download or Project Data."},
+    "task.dlg.create_failed": {"zh_CN": "创建分析失败:\n{0}", "en_US": "Failed to create analysis:\n{0}"},
+    "task.dlg.success": {"zh_CN": "成功", "en_US": "Success"},
+    "task.dlg.error": {"zh_CN": "错误", "en_US": "Error"},
+    "task.dlg.unknown_error": {"zh_CN": "未知错误", "en_US": "Unknown error"},
+    "task.btn.stop": {"zh_CN": "停止", "en_US": "Stop"},
+    "task.btn.delete": {"zh_CN": "删除任务", "en_US": "Delete Task"},
+    "task.btn.cleanup": {"zh_CN": "清理已完成", "en_US": "Cleanup Completed"},
+    "task.status.running": {"zh_CN": "运行中", "en_US": "Running"},
+    "task.status.completed": {"zh_CN": "已完成", "en_US": "Completed"},
+    "task.status.failed": {"zh_CN": "失败", "en_US": "Failed"},
+    "task.status.cancelled": {"zh_CN": "已取消", "en_US": "Cancelled"},
+    "task.status.active": {"zh_CN": "就绪", "en_US": "Ready"},
+    "task.status.load_failed": {"zh_CN": "加载失败", "en_US": "Load failed"},
+    "task.status.summary": {"zh_CN": "共 {0} 个任务 | 运行中: {1} | 已完成: {2}", "en_US": "{0} tasks | Running: {1} | Completed: {2}"},
+    "task.warn.select_stop": {"zh_CN": "请先选择要停止的任务", "en_US": "Please select a task to stop"},
+    "task.warn.select_delete": {"zh_CN": "请先选择要删除的任务", "en_US": "Please select a task to delete"},
+    "task.confirm.delete": {"zh_CN": "确定要删除任务 {0} 吗？\n这将删除所有相关数据且无法恢复。", "en_US": "Delete task {0}?\nAll related data will be permanently removed."},
+    "task.error.delete_failed": {"zh_CN": "删除失败: {0}", "en_US": "Delete failed: {0}"},
+    "task.confirm.cleanup": {"zh_CN": "确定要删除所有已取消和已完成的任务吗？\n这将删除所有相关数据且无法恢复。", "en_US": "Delete all cancelled and completed tasks?\nAll related data will be permanently removed."},
+    "task.info.deleted": {"zh_CN": "已删除 {0} 个任务", "en_US": "Deleted {0} task(s)"},
+
+    # ── Data calc page ──
+    "calc.title": {"zh_CN": "数据计算", "en_US": "Data Calculation"},
+    "calc.task_params": {"zh_CN": "任务参数", "en_US": "Task Parameters"},
+    "calc.station_select": {"zh_CN": "站点选择（可鼠标多选）", "en_US": "Station Selection (multi-select)"},
+
+    # ── Common dialogs ──
+    "dlg.confirm": {"zh_CN": "确认", "en_US": "Confirm"},
+    "dlg.cancel": {"zh_CN": "取消", "en_US": "Cancel"},
+    "dlg.confirm_clear": {"zh_CN": "确定要清空所有结果吗？\n此操作不可恢复。", "en_US": "Clear all results?\nThis cannot be undone."},
+    "dlg.warning": {"zh_CN": "警告", "en_US": "Warning"},
+    "dlg.error": {"zh_CN": "错误", "en_US": "Error"},
+    "dlg.success": {"zh_CN": "成功", "en_US": "Success"},
+    "dlg.yes": {"zh_CN": "是", "en_US": "Yes"},
+    "dlg.no": {"zh_CN": "否", "en_US": "No"},
+
+    # ── Grid axis labels ──
+    "grid.lon_label": {"zh_CN": "经度 (°E)", "en_US": "Longitude (°E)"},
+    "grid.lat_label": {"zh_CN": "纬度 (°N)", "en_US": "Latitude (°N)"},
+
+    # ── Export dialog ──
+    "export.title": {"zh_CN": "导出结果", "en_US": "Export Result"},
+    "export.select_result": {"zh_CN": "请先选择结果", "en_US": "Please select a result first"},
+    "export.done": {"zh_CN": "导出完成", "en_US": "Export complete"},
+    "export.failed": {"zh_CN": "导出失败", "en_US": "Export failed"},
+
+    # ── Export image dialog ──
+    "vis.btn.export_image": {"zh_CN": "导出图片", "en_US": "Export Image"},
+    "export_img.title": {"zh_CN": "导出可视化图片", "en_US": "Export Visualization Image"},
+    "export_img.series": {"zh_CN": "时序图", "en_US": "Time Series"},
+    "export_img.map": {"zh_CN": "区域地图 (24小时合成)", "en_US": "Regional Map (24h Composite)"},
+    "export_img.select_one": {"zh_CN": "请至少选择一种图片类型", "en_US": "Select at least one image type"},
+    "export_img.format": {"zh_CN": "图片格式:", "en_US": "Format:"},
+    "export_img.no_result": {"zh_CN": "请先选择一个结果", "en_US": "Please select a result first"},
+    "export_img.done": {"zh_CN": "图片导出完成: {0}", "en_US": "Image export complete: {0}"},
+    "export_img.no_map_data": {"zh_CN": "当前结果没有地图数据，无法导出区域地图", "en_US": "No map data for current result"},
+    "export_img.exporting": {"zh_CN": "正在导出图片...", "en_US": "Exporting images..."},
+    "export_img.scope_current": {"zh_CN": "仅当前结果", "en_US": "Current result only"},
+    "export_img.scope_all": {"zh_CN": "全部筛选结果", "en_US": "All filtered results"},
+    "export_img.scope": {"zh_CN": "导出范围:", "en_US": "Scope:"},
+    "export_img.batch_done": {"zh_CN": "批量导出完成，共导出 {0} 个结果至 {1} 个文件夹", "en_US": "Batch export done: {0} results in {1} folders"},
+    "export_img.no_filtered": {"zh_CN": "当前没有筛选结果可导出", "en_US": "No filtered results to export"},
+
+    # ── Status messages ──
+    "status.ready": {"zh_CN": "就绪", "en_US": "Ready"},
+
+    # ── Upload page - dynamic status / progress messages ──
+    "upload.dlg.select_file": {"zh_CN": "选择{0}文件", "en_US": "Select {0} Files"},
+    "upload.status.no_obs": {"zh_CN": "请上传必要的文件 (至少需要OBS观测数据)", "en_US": "Please upload required files (at least OBS data required)"},
+    "upload.status.files_ready": {"zh_CN": "文件已就绪 ({0})", "en_US": "Files ready ({0})"},
+    "upload.status.please_upload_required": {"zh_CN": "请上传必要的文件 (带*号的为必填)", "en_US": "Please upload required files (* marks required)"},
+    "upload.status.stopped_tasks": {"zh_CN": "已停止 {0} 个运行中的任务", "en_US": "Stopped {0} running task(s)"},
+    "upload.status.stop_requested": {"zh_CN": "已请求停止当前任务，正在等待当前计算步退出", "en_US": "Stop requested. Waiting for the current compute step to exit."},
+    "upload.warn.no_obs": {"zh_CN": "请上传至少OBS观测数据文件", "en_US": "Please upload at least OBS observation data"},
+    "upload.warn.no_metric": {"zh_CN": "请至少选择一个可用的闪烁指标", "en_US": "Please select at least one available scintillation index"},
+    "upload.warn.no_file": {"zh_CN": "请先选择输入文件", "en_US": "Please select input files first"},
+    "upload.warn.stop_failed": {"zh_CN": "停止任务失败，任务可能已经结束", "en_US": "Failed to stop the task. It may have already finished."},
+    "upload.progress.creating_project": {"zh_CN": "正在创建项目...", "en_US": "Creating project..."},
+    "upload.progress.scanning_files": {"zh_CN": "正在扫描文件...", "en_US": "Scanning files..."},
+    "upload.progress.creating_task": {"zh_CN": "正在创建任务...", "en_US": "Creating task..."},
+    "upload.progress.task_started": {"zh_CN": "任务已启动: {0}", "en_US": "Task started: {0}"},
+    "upload.progress.processing": {"zh_CN": "处理中... 运行ID: {0}", "en_US": "Processing... Run ID: {0}"},
+    "upload.progress.stop_requested": {"zh_CN": "正在停止任务...", "en_US": "Stopping task..."},
+    "upload.progress.task_completed": {"zh_CN": "分析已完成!", "en_US": "Analysis completed!"},
+    "upload.status.task_completed": {"zh_CN": "分析已完成", "en_US": "Analysis completed"},
+    "upload.progress.task_failed": {"zh_CN": "任务失败", "en_US": "Task failed"},
+    "upload.status.task_failed": {"zh_CN": "任务失败: {0}", "en_US": "Task failed: {0}"},
+    "upload.progress.initializing": {"zh_CN": "正在初始化任务...", "en_US": "Initializing task..."},
+    "upload.progress.running": {"zh_CN": "处理中... {0}/{1} ({2}%)", "en_US": "Processing... {0}/{1} ({2}%)"},
+    "upload.progress.status": {"zh_CN": "状态: {0}", "en_US": "Status: {0}"},
+    "upload.error.create_project": {"zh_CN": "创建项目失败", "en_US": "Failed to create project"},
+    "upload.error.scan_files": {"zh_CN": "文件扫描失败", "en_US": "Failed to scan files"},
+    "upload.error.no_station": {"zh_CN": "扫描完成但未识别到有效站点", "en_US": "Scan completed but no valid stations found"},
+    "upload.error.validate_failed": {"zh_CN": "任务校验失败", "en_US": "Task validation failed"},
+    "upload.error.validate_blocked": {"zh_CN": "任务校验未通过", "en_US": "Task validation blocked"},
+    "upload.error.validate_blocked_detail": {"zh_CN": "任务校验未通过:\n{0}", "en_US": "Task validation blocked:\n{0}"},
+    "upload.error.create_task": {"zh_CN": "创建任务失败", "en_US": "Failed to create task"},
+    "upload.warn.start_failed": {"zh_CN": "任务创建成功但启动失败，请手动开始", "en_US": "Task created but failed to start. Please start manually"},
+    "upload.info.station": {"zh_CN": "站点", "en_US": "Stations"},
+    "upload.info.system": {"zh_CN": "系统", "en_US": "Systems"},
+    "upload.info.date_to": {"zh_CN": "至", "en_US": "to"},
+    "upload.info.warning_prefix": {"zh_CN": "警告", "en_US": "Warning"},
+    "upload.info.unknown_error": {"zh_CN": "未知错误", "en_US": "Unknown error"},
+    "upload.info.unknown_blocking": {"zh_CN": "未知阻断", "en_US": "Unknown blocking issue"},
+
+    # ── Upload page - experimental options ──
+    "upload.exp_sigma": {"zh_CN": "启用非GPS SIGMA实验", "en_US": "Enable Non-GPS SIGMA Experiment"},
+    "upload.exp_sigma_tooltip": {"zh_CN": "启用后允许非GPS系统(GLO/GAL/BDS)计算sigma-phi-f，链路等级将变为EXPERIMENTAL", "en_US": "Allow non-GPS systems (GLO/GAL/BDS) to compute sigma-phi-f. Chain level will become EXPERIMENTAL"},
+
+    # ── Settings page - RINEX policy ──
+    "set.rinex_policy": {"zh_CN": "RINEX近似坐标策略", "en_US": "RINEX Approx. Coordinate Policy"},
+
+    # ── Export image info ──
+    "export_img.info": {"zh_CN": "当前: {0} / {1}  |  筛选结果: {2} 条", "en_US": "Current: {0} / {1} | Filtered: {2} results"},
+
+    # ── Download page ──
+    "nav.download": {"zh_CN": "数据下载", "en_US": "Data Download"},
+    "set.download": {"zh_CN": "数据下载 / Data Download", "en_US": "Data Download"},
+    "set.download_mode_fast": {"zh_CN": "免登录快速模式 (BKG/WHU)", "en_US": "Public Fast Mode (BKG/WHU)"},
+    "set.download_mode_cddis": {"zh_CN": "CDDIS完整模式 (Earthdata)", "en_US": "CDDIS Full Mode (Earthdata)"},
+    "set.earthdata_enable": {"zh_CN": "启用 CDDIS / Earthdata 账号", "en_US": "Enable CDDIS / Earthdata Account"},
+    "set.download_hint": {"zh_CN": "账号只保存在本机 workspace 数据库中；启用后下载页会优先查询 CDDIS。", "en_US": "Credentials are stored locally in workspace DB. CDDIS sources take priority when enabled."},
+    "set.download_source": {"zh_CN": "下载源模式", "en_US": "Source Mode"},
+    "set.earthdata_user": {"zh_CN": "Earthdata 用户名", "en_US": "Earthdata Username"},
+    "set.earthdata_pass": {"zh_CN": "Earthdata 密码", "en_US": "Earthdata Password"},
+    "dl.title": {"zh_CN": "数据下载", "en_US": "Data Download"},
+    "dl.target_dir": {"zh_CN": "目标目录: workspace/downloads", "en_US": "Target directory: workspace/downloads"},
+    "dl.target_task": {"zh_CN": "目标项目: {0}", "en_US": "Target project: {0}"},
+    "dl.region_section": {"zh_CN": "快速选择区域", "en_US": "Quick Region Select"},
+    "dl.station_section": {"zh_CN": "手动输入站点", "en_US": "Enter Stations Manually"},
+    "dl.station_codes": {"zh_CN": "站点代码:", "en_US": "Station codes:"},
+    "dl.station_placeholder": {"zh_CN": "例如: WUHN, BJFS, CHAN", "en_US": "e.g.: WUHN, BJFS, CHAN"},
+    "dl.options": {"zh_CN": "选项", "en_US": "Options"},
+    "dl.start_date": {"zh_CN": "开始日期:", "en_US": "Start date:"},
+    "dl.end_date": {"zh_CN": "结束日期:", "en_US": "End date:"},
+    "dl.data_types": {"zh_CN": "数据类型:", "en_US": "Data types:"},
+    "dl.dtype_obs": {"zh_CN": "观测 OBS", "en_US": "Observation OBS"},
+    "dl.dtype_sp3": {"zh_CN": "星历 SP3", "en_US": "Ephemeris SP3"},
+    "dl.dtype_clk": {"zh_CN": "钟差 CLK", "en_US": "Clock CLK"},
+    "dl.dtype_atx": {"zh_CN": "天线 ATX", "en_US": "Antenna ATX"},
+    "dl.dtype_nav": {"zh_CN": "广播 NAV", "en_US": "Broadcast NAV"},
+    "dl.btn_query": {"zh_CN": "查询候选数据", "en_US": "Query Candidates"},
+    "dl.btn_download": {"zh_CN": "下载所选并导入", "en_US": "Download Selected & Import"},
+    "dl.status_ready": {"zh_CN": "准备就绪", "en_US": "Ready"},
+    "dl.status_querying": {"zh_CN": "查询候选源...", "en_US": "Querying candidates..."},
+    "dl.status_query_cddis": {"zh_CN": "查询候选源... CDDIS 完整模式已启用", "en_US": "Querying candidates... CDDIS full mode enabled"},
+    "dl.status_done": {"zh_CN": "去重完成，等待下载", "en_US": "De-duplication complete, ready to download"},
+    "dl.status_scanning": {"zh_CN": "正在扫描导入的文件...", "en_US": "Scanning imported files..."},
+    "dl.status_scan_done": {"zh_CN": "扫描完成，正在更新界面...", "en_US": "Scan complete, updating UI..."},
+    "dl.status_scan_fail": {"zh_CN": "扫描失败: {0}", "en_US": "Scan failed: {0}"},
+    "dl.status_downloading": {"zh_CN": "下载/转换 {0} 个数据项...", "en_US": "Downloading/processing {0} items..."},
+    "dl.status_download_done": {"zh_CN": "下载完成: 成功 {0}, 失败 {1}", "en_US": "Download complete: {0} succeeded, {1} failed"},
+    "dl.status_download_done_import": {"zh_CN": "下载完成: 成功 {0}, 失败 {1}, 项目文件 {2}", "en_US": "Download complete: {0} succeeded, {1} failed, {2} project files"},
+    "dl.status_error": {"zh_CN": "查询错误: {0}", "en_US": "Query error: {0}"},
+    "dl.status_download_error": {"zh_CN": "下载错误: {0}", "en_US": "Download error: {0}"},
+    "dl.region_selected": {"zh_CN": "已选择 {0}: {1} 个站点", "en_US": "Selected {0}: {1} stations"},
+    "dl.results_section": {"zh_CN": "去重后的查询结果", "en_US": "De-duplicated Results"},
+    "dl.results_hint": {"zh_CN": "点击查询后显示每个站点/日期/类型的最佳候选", "en_US": "Click Query to show best candidates per station/date/type"},
+    "dl.found_items": {"zh_CN": "找到 {0} 个去重数据项，共 {1}", "en_US": "Found {0} de-duplicated items, total {1}"},
+    "dl.obs_missing": {"zh_CN": "；OBS 未找到: {0}", "en_US": "; OBS not found: {0}"},
+    "dl.obs_missing_more": {"zh_CN": " 等 {0} 项", "en_US": " and {0} more"},
+    "dl.step_select": {"zh_CN": "选择项目", "en_US": "Select Project"},
+    "dl.step_query": {"zh_CN": "查询数据", "en_US": "Query Data"},
+    "dl.step_download": {"zh_CN": "下载导入", "en_US": "Download & Import"},
+    "dl.task_section": {"zh_CN": "目标项目", "en_US": "Target Project"},
+    "dl.task_label": {"zh_CN": "项目:", "en_US": "Project:"},
+    "dl.col_select": {"zh_CN": "选择", "en_US": "Select"},
+    "dl.col_type": {"zh_CN": "类型", "en_US": "Type"},
+    "dl.col_date_station": {"zh_CN": "日期/站点", "en_US": "Date/Station"},
+    "dl.col_filename": {"zh_CN": "文件名", "en_US": "Filename"},
+    "dl.col_size": {"zh_CN": "大小", "en_US": "Size"},
+    "dl.col_source": {"zh_CN": "源", "en_US": "Source"},
+    "dl.warn_no_station": {"zh_CN": "请输入站点代码，或选择一个区域", "en_US": "Please enter station codes or select a region"},
+    "dl.warn_bad_date": {"zh_CN": "结束日期不能早于开始日期", "en_US": "End date cannot be before start date"},
+    "dl.warn_no_type": {"zh_CN": "请选择至少一种数据类型", "en_US": "Please select at least one data type"},
+    "dl.warn_no_selection": {"zh_CN": "请选择要下载的数据项", "en_US": "Please select items to download"},
+    "dl.complete": {"zh_CN": "完成", "en_US": "Complete"},
+    "dl.fail_items": {"zh_CN": "失败项:", "en_US": "Failed items:"},
+    "dl.phase_download": {"zh_CN": "下载", "en_US": "Download"},
+    "dl.phase_processing": {"zh_CN": "处理", "en_US": "Processing"},
+    "dl.phase_done": {"zh_CN": "完成", "en_US": "Done"},
+    "dl.exists": {"zh_CN": "已存在: {0}", "en_US": "Already exists: {0}"},
+    "dl.finished": {"zh_CN": "完成: {0}", "en_US": "Finished: {0}"},
+    "dl.failed_key": {"zh_CN": "失败: {0} - {1}", "en_US": "Failed: {0} - {1}"},
+    "dl.downloading_file": {"zh_CN": "下载 {0}", "en_US": "Downloading {0}"},
+    "dl.processing_file": {"zh_CN": "处理 {0}", "en_US": "Processing {0}"},
+}
+
+
+def tr(key: str) -> str:
+    """Shortcut for LanguageManager.instance().t(key)."""
+    return LanguageManager.instance().t(key)
+

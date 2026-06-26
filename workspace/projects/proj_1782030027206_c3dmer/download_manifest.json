@@ -1,0 +1,379 @@
+{
+  "updatedAt": "2026-06-21T08:35:09Z",
+  "results": [
+    {
+      "success": true,
+      "canonical_key": "ATX:GLOBAL:IGS20",
+      "kind": "ATX",
+      "file_path": "workspace\\projects\\proj_1782030027206_c3dmer\\raw\\atx\\igs20.atx",
+      "raw_path": "workspace\\projects\\proj_1782030027206_c3dmer\\raw\\atx\\igs20.atx",
+      "url": "https://igs.bkg.bund.de/root_ftp/IGS/station/general/igs20.atx",
+      "source_used": "BKG_IGS20_atx",
+      "size": 60062672,
+      "elapsed_sec": 428.3290000000002,
+      "skipped": false,
+      "imported": true,
+      "error": "",
+      "attempts": [
+        {
+          "url": "https://igs.bkg.bund.de/root_ftp/IGS/station/general/igs20.atx",
+          "source": "BKG_IGS20_atx",
+          "success": true,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "success": true,
+      "canonical_key": "CLK:2025-01-01",
+      "kind": "CLK",
+      "file_path": "workspace\\projects\\proj_1782030027206_c3dmer\\raw\\clk\\IGS0OPSFIN_20250010000_01D_05M_CLK.CLK",
+      "raw_path": "workspace\\projects\\proj_1782030027206_c3dmer\\raw\\clk\\IGS0OPSFIN_20250010000_01D_05M_CLK.CLK.gz",
+      "url": "https://cddis.nasa.gov/archive/gnss/products/2347/IGS0OPSFIN_20250010000_01D_05M_CLK.CLK.gz",
+      "source_used": "CDDIS_IGS_clk",
+      "size": 5484797,
+      "elapsed_sec": 11.032000000000153,
+      "skipped": false,
+      "imported": true,
+      "error": "",
+      "attempts": [
+        {
+          "url": "https://cddis.nasa.gov/archive/gnss/products/2347/IGS0OPSFIN_20250010000_01D_05M_CLK.CLK.gz",
+          "source": "CDDIS_IGS_clk",
+          "success": true,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "success": true,
+      "canonical_key": "NAV:2025-01-01",
+      "kind": "NAV",
+      "file_path": "workspace\\projects\\proj_1782030027206_c3dmer\\raw\\nav\\BRDC00IGS_R_20250010000_01D_MN.rnx",
+      "raw_path": "workspace\\projects\\proj_1782030027206_c3dmer\\raw\\nav\\BRDC00IGS_R_20250010000_01D_MN.rnx.gz",
+      "url": "https://cddis.nasa.gov/archive/gnss/data/daily/2025/001/25p/BRDC00IGS_R_20250010000_01D_MN.rnx.gz",
+      "source_used": "CDDIS_brdc",
+      "size": 11349130,
+      "elapsed_sec": 15.860000000000127,
+      "skipped": false,
+      "imported": true,
+      "error": "",
+      "attempts": [
+        {
+          "url": "https://cddis.nasa.gov/archive/gnss/data/daily/2025/001/25p/BRDC00IGS_R_20250010000_01D_MN.rnx.gz",
+          "source": "CDDIS_brdc",
+          "success": true,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "success": true,
+      "canonical_key": "OBS:BJFS:2025-01-01",
+      "kind": "OBS",
+      "file_path": "workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\bjfs0010.25o",
+      "raw_path": "workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\bjfs0010.25d.gz",
+      "url": "https://cddis.nasa.gov/archive/gnss/data/daily/2025/001/25d/bjfs0010.25d.gz",
+      "source_used": "CDDIS_obs_d",
+      "size": 6242468,
+      "elapsed_sec": 19.016000000000076,
+      "skipped": false,
+      "imported": true,
+      "error": "",
+      "attempts": [
+        {
+          "url": "https://cddis.nasa.gov/archive/gnss/data/daily/2025/001/25d/BJFS00CHN_R_20250010000_01D_30S_MO.crx.gz",
+          "source": "CDDIS_obs_crx",
+          "success": false,
+          "error": "404 Client Error: Not Found for url: https://cddis.nasa.gov/archive/gnss/data/daily/2025/001/25d/BJFS00CHN_R_20250010000_01D_30S_MO.crx.gz"
+        },
+        {
+          "url": "https://cddis.nasa.gov/archive/gnss/data/daily/2025/001/25d/bjfs0010.25d.gz",
+          "source": "CDDIS_obs_d",
+          "success": true,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "success": true,
+      "canonical_key": "OBS:CHAN:2025-01-01",
+      "kind": "OBS",
+      "file_path": "workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\chan0010.25o",
+      "raw_path": "workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\chan0010.25d.gz",
+      "url": "https://cddis.nasa.gov/archive/gnss/data/daily/2025/001/25d/chan0010.25d.gz",
+      "source_used": "CDDIS_obs_d",
+      "size": 3039466,
+      "elapsed_sec": 8.0,
+      "skipped": false,
+      "imported": true,
+      "error": "",
+      "attempts": [
+        {
+          "url": "https://cddis.nasa.gov/archive/gnss/data/daily/2025/001/25d/CHAN00CHN_R_20250010000_01D_30S_MO.crx.gz",
+          "source": "CDDIS_obs_crx",
+          "success": false,
+          "error": "404 Client Error: Not Found for url: https://cddis.nasa.gov/archive/gnss/data/daily/2025/001/25d/CHAN00CHN_R_20250010000_01D_30S_MO.crx.gz"
+        },
+        {
+          "url": "https://cddis.nasa.gov/archive/gnss/data/daily/2025/001/25d/chan0010.25d.gz",
+          "source": "CDDIS_obs_d",
+          "success": true,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "success": true,
+      "canonical_key": "OBS:DAEJ:2025-01-01",
+      "kind": "OBS",
+      "file_path": "workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\daej0010.25o",
+      "raw_path": "workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\daej0010.25d.gz",
+      "url": "https://cddis.nasa.gov/archive/gnss/data/daily/2025/001/25d/daej0010.25d.gz",
+      "source_used": "CDDIS_obs_d",
+      "size": 9390568,
+      "elapsed_sec": 14.094000000000051,
+      "skipped": false,
+      "imported": true,
+      "error": "",
+      "attempts": [
+        {
+          "url": "https://cddis.nasa.gov/archive/gnss/data/daily/2025/001/25d/daej0010.25d.gz",
+          "source": "CDDIS_obs_d",
+          "success": true,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "success": true,
+      "canonical_key": "OBS:HKSL:2025-01-01",
+      "kind": "OBS",
+      "file_path": "workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\hksl0010.25o",
+      "raw_path": "workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\hksl0010.25d.gz",
+      "url": "https://cddis.nasa.gov/archive/gnss/data/daily/2025/001/25d/hksl0010.25d.gz",
+      "source_used": "CDDIS_obs_d",
+      "size": 8437103,
+      "elapsed_sec": 12.75,
+      "skipped": false,
+      "imported": true,
+      "error": "",
+      "attempts": [
+        {
+          "url": "https://cddis.nasa.gov/archive/gnss/data/daily/2025/001/25d/hksl0010.25d.gz",
+          "source": "CDDIS_obs_d",
+          "success": true,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "success": true,
+      "canonical_key": "OBS:HKWS:2025-01-01",
+      "kind": "OBS",
+      "file_path": "workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\hkws0010.25o",
+      "raw_path": "workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\hkws0010.25d.gz",
+      "url": "https://cddis.nasa.gov/archive/gnss/data/daily/2025/001/25d/hkws0010.25d.gz",
+      "source_used": "CDDIS_obs_d",
+      "size": 8178385,
+      "elapsed_sec": 20.09400000000005,
+      "skipped": false,
+      "imported": true,
+      "error": "",
+      "attempts": [
+        {
+          "url": "https://cddis.nasa.gov/archive/gnss/data/daily/2025/001/25d/hkws0010.25d.gz",
+          "source": "CDDIS_obs_d",
+          "success": true,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "success": true,
+      "canonical_key": "OBS:SHAO:2025-01-01",
+      "kind": "OBS",
+      "file_path": "workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\shao0010.25o",
+      "raw_path": "workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\shao0010.25d.gz",
+      "url": "https://cddis.nasa.gov/archive/gnss/data/daily/2025/001/25d/shao0010.25d.gz",
+      "source_used": "CDDIS_obs_d",
+      "size": 2357928,
+      "elapsed_sec": 11.545999999999822,
+      "skipped": false,
+      "imported": true,
+      "error": "",
+      "attempts": [
+        {
+          "url": "https://cddis.nasa.gov/archive/gnss/data/daily/2025/001/25d/SHAO00CHN_R_20250010000_01D_30S_MO.crx.gz",
+          "source": "CDDIS_obs_crx",
+          "success": false,
+          "error": "404 Client Error: Not Found for url: https://cddis.nasa.gov/archive/gnss/data/daily/2025/001/25d/SHAO00CHN_R_20250010000_01D_30S_MO.crx.gz"
+        },
+        {
+          "url": "https://cddis.nasa.gov/archive/gnss/data/daily/2025/001/25d/shao0010.25d.gz",
+          "source": "CDDIS_obs_d",
+          "success": true,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "success": true,
+      "canonical_key": "OBS:SUWN:2025-01-01",
+      "kind": "OBS",
+      "file_path": "workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\suwn0010.25o",
+      "raw_path": "workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\suwn0010.25d.gz",
+      "url": "https://cddis.nasa.gov/archive/gnss/data/daily/2025/001/25d/suwn0010.25d.gz",
+      "source_used": "CDDIS_obs_d",
+      "size": 5635199,
+      "elapsed_sec": 8.561999999999898,
+      "skipped": false,
+      "imported": true,
+      "error": "",
+      "attempts": [
+        {
+          "url": "https://cddis.nasa.gov/archive/gnss/data/daily/2025/001/25d/suwn0010.25d.gz",
+          "source": "CDDIS_obs_d",
+          "success": true,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "success": true,
+      "canonical_key": "OBS:URUM:2025-01-01",
+      "kind": "OBS",
+      "file_path": "workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\URUM00CHN_R_20250010000_01D_30S_MO.rnx",
+      "raw_path": "workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\URUM00CHN_R_20250010000_01D_30S_MO.crx.gz",
+      "url": "https://cddis.nasa.gov/archive/gnss/data/daily/2025/001/25d/URUM00CHN_R_20250010000_01D_30S_MO.crx.gz",
+      "source_used": "CDDIS_obs_crx",
+      "size": 73607110,
+      "elapsed_sec": 45.34299999999985,
+      "skipped": false,
+      "imported": true,
+      "error": "",
+      "attempts": [
+        {
+          "url": "https://cddis.nasa.gov/archive/gnss/data/daily/2025/001/25d/URUM00CHN_R_20250010000_01D_30S_MO.crx.gz",
+          "source": "CDDIS_obs_crx",
+          "success": true,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "success": false,
+      "canonical_key": "OBS:WUH2:2025-01-01",
+      "kind": "OBS",
+      "file_path": "",
+      "raw_path": "",
+      "url": "ftp://igs.gnsswhu.cn/pub/gps/data/daily/2025/001/25o/wuh20010.25o.gz",
+      "source_used": "WHU_IGS_obs_o",
+      "size": 0,
+      "elapsed_sec": 237.95299999999997,
+      "skipped": false,
+      "imported": false,
+      "error": "[WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。",
+      "attempts": [
+        {
+          "url": "https://cddis.nasa.gov/archive/gnss/data/daily/2025/001/25d/WUH200CHN_R_20250010000_01D_30S_MO.crx.gz",
+          "source": "CDDIS_obs_crx",
+          "success": false,
+          "error": "HTTPSConnectionPool(host='cddis.nasa.gov', port=443): Read timed out."
+        },
+        {
+          "url": "https://cddis.nasa.gov/archive/gnss/data/daily/2025/001/25d/wuh20010.25d.gz",
+          "source": "CDDIS_obs_d",
+          "success": false,
+          "error": "404 Client Error: Not Found for url: https://cddis.nasa.gov/archive/gnss/data/daily/2025/001/25d/wuh20010.25d.gz"
+        },
+        {
+          "url": "https://igs.ign.fr/pub/igs/data/2025/001/25d/WUH200CHN_R_20250010000_01D_30S_MO.rnx.gz",
+          "source": "IGN_IGS_obs_rnx",
+          "success": false,
+          "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1016)>"
+        },
+        {
+          "url": "ftp://igs.gnsswhu.cn/pub/gps/data/daily/2025/001/25d/wuh200SIT_R_20250010000_01D_30S_MO.rnx.gz",
+          "source": "WHU_MGEX_obs_rnx",
+          "success": false,
+          "error": "[WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。"
+        },
+        {
+          "url": "ftp://igs.gnsswhu.cn/pub/gps/data/daily/2025/001/25d/wuh200SIT_R_20250010000_01D_30S_MO.rnx.gz",
+          "source": "WHU_MGEX_obs_rnx",
+          "success": false,
+          "error": "[WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。"
+        },
+        {
+          "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/001/WUH200CHN_R_20250010000_01D_30S_MO.crx.gz",
+          "source": "BKG_IGS_obs_crx",
+          "success": false,
+          "error": "[WinError 2] 系统找不到指定的文件。: 'workspace\\\\projects\\\\proj_1782030027206_c3dmer\\\\raw\\\\obs\\\\WUH200CHN_R_20250010000_01D_30S_MO.crx.gz.part'"
+        },
+        {
+          "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/001/wuh20010.25d.gz",
+          "source": "BKG_IGS_obs_d",
+          "success": false,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "ftp://igs.gnsswhu.cn/pub/gps/data/daily/2025/001/25d/WUH200CHN_R_20250010000_01D_30S_MO.crx.gz",
+          "source": "WHU_MGEX_obs_crx",
+          "success": false,
+          "error": "[WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。"
+        },
+        {
+          "url": "ftp://igs.gnsswhu.cn/pub/gps/data/daily/2025/001/25o/wuh20010.25o.gz",
+          "source": "WHU_IGS_obs_o",
+          "success": false,
+          "error": "[WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。"
+        }
+      ]
+    },
+    {
+      "success": true,
+      "canonical_key": "OBS:WUHN:2025-01-01",
+      "kind": "OBS",
+      "file_path": "workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\WUHN00CHN_R_20250010000_01D_30S_MO.rnx",
+      "raw_path": "workspace\\projects\\proj_1782030027206_c3dmer\\raw\\obs\\WUHN00CHN_R_20250010000_01D_30S_MO.crx.gz",
+      "url": "https://cddis.nasa.gov/archive/gnss/data/daily/2025/001/25d/WUHN00CHN_R_20250010000_01D_30S_MO.crx.gz",
+      "source_used": "CDDIS_obs_crx",
+      "size": 8876403,
+      "elapsed_sec": 49.71900000000005,
+      "skipped": false,
+      "imported": true,
+      "error": "",
+      "attempts": [
+        {
+          "url": "https://cddis.nasa.gov/archive/gnss/data/daily/2025/001/25d/WUHN00CHN_R_20250010000_01D_30S_MO.crx.gz",
+          "source": "CDDIS_obs_crx",
+          "success": true,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "success": true,
+      "canonical_key": "SP3:2025-01-01",
+      "kind": "SP3",
+      "file_path": "workspace\\projects\\proj_1782030027206_c3dmer\\raw\\sp3\\IGS0OPSFIN_20250010000_01D_15M_ORB.SP3",
+      "raw_path": "workspace\\projects\\proj_1782030027206_c3dmer\\raw\\sp3\\IGS0OPSFIN_20250010000_01D_15M_ORB.SP3.gz",
+      "url": "https://cddis.nasa.gov/archive/gnss/products/2347/IGS0OPSFIN_20250010000_01D_15M_ORB.SP3.gz",
+      "source_used": "CDDIS_IGS_sp3",
+      "size": 253250,
+      "elapsed_sec": 7.719000000000051,
+      "skipped": false,
+      "imported": true,
+      "error": "",
+      "attempts": [
+        {
+          "url": "https://cddis.nasa.gov/archive/gnss/products/2347/IGS0OPSFIN_20250010000_01D_15M_ORB.SP3.gz",
+          "source": "CDDIS_IGS_sp3",
+          "success": true,
+          "error": ""
+        }
+      ]
+    }
+  ]
+}

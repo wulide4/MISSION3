@@ -1,0 +1,11 @@
+{
+  "timestampUtc": "2026-06-23T11:28:23.683402+00:00",
+  "source": "main",
+  "pythonVersion": "3.11.15 | packaged by conda-forge | (main, Mar  5 2026, 16:36:00) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.22631-SP0",
+  "pid": 41872,
+  "exceptionType": "AttributeError",
+  "message": "'NoneType' object has no attribute 'set_project'",
+  "traceback": "Traceback (most recent call last):\n  File \"E:\\2026_mapping_competition\\备份0622\\ISD\\src\\isd\\ui\\main_window.py\", line 171, in _open_project_workspace\n    self.situation_page.set_project(project_id)\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAttributeError: 'NoneType' object has no attribute 'set_project'\n",
+  "context": {}
+}
